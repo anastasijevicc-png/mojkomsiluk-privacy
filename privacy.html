@@ -379,13 +379,13 @@
     </tr>
     <tr>
       <td><strong>ImprovMX</strong> (ImprovMX Incorporated)<br>prijem mejlova poslatih na podrska@mojkomsiluk.com</td>
-      <td>tvoja e-mail adresa i sadržaj mejla koji nam pošalješ; ImprovMX ga samo prosleđuje u naše sanduče (red ispod), a podatke o prosleđenim mejlovima čuva 7 dana</td>
+      <td>tvoja e-mail adresa, sadržaj mejla koji nam pošalješ i prilozi; ImprovMX ga samo prosleđuje u naše sanduče (red ispod), a podatke o prosleđenim mejlovima čuva 7 dana</td>
       <td>Sjedinjene Američke Države</td>
     </tr>
     <tr>
       <td><strong>Google</strong> (Gmail)<br>naše poštansko sanduče podrške</td>
       <td>mejlovi koje nam pošalješ (e-mail adresa, sadržaj i prilozi) i naši odgovori</td>
-      <td>SAD i druge države u kojima Google ima servere</td>
+      <td>Sjedinjene Američke Države (mreža servera u više država)</td>
     </tr>
   </table>
   </div>
@@ -520,10 +520,10 @@
     <tr><td>Rezultati automatske provere sadržaja</td><td>Ocene koje vrati automatska provera čuvamo 30 dana od provere, pa ih brišemo. Ako je sadržaj pod otvorenom prijavom, čuvamo ih dok je prijava otvorena i još 30 dana posle njenog zatvaranja. Ostaje samo oznaka da li je sadržaj prikazan ili sakriven, dok postoji sam sadržaj.</td></tr>
     <tr><td>Fotografija profila koju smo uklonili</td><td>zapis o uklonjenoj fotografiji briše se automatski 30 dana od uklanjanja; sam fajl, koji drugi korisnici u aplikaciji ne vide, ostaje u skladištu do brisanja naloga. Ako se na nju (ili na drugi tvoj sadržaj) odnosi otvorena prijava, zapis i fajl čuvaju se do zatvaranja prijave, a zatim još 12 meseci, kao dokaz prijave; kod isključenog naloga i do 12 meseci posle kraja isključenja, a kod sumnje na zloupotrebu dece duže (napomene ispod).</td></tr>
     <tr><td>Pozivi u grupu</td><td>prihvaćen poziv se briše odmah; ostali (i odbijen) 30 dana od slanja, pa se brišu automatski; brišu se i kad se obriše grupa ili nalog onoga ko poziva ili onoga ko je pozvan</td></tr>
-    <tr><td>Token za obaveštenja</td><td>briše se pri odjavi; ako telefon pri odjavi nije bio na mreži, pa token nije mogao odmah da se obriše, server ga briše automatski najkasnije 90 dana od kada ga je aplikacija na tom telefonu poslednji put osvežila; dnevnik poslatih obaveštenja (sa tokenom, bez teksta) briše se posle 48 sati, a zapis o obaveštenju o poruci na Androidu (bez teksta) posle jednog dana</td></tr>
+    <tr><td>Token za obaveštenja</td><td>briše se pri odjavi. Ako brisanje pri odjavi ne uspe ili ako aplikaciju ukloniš bez odjave, zapis tokena tog telefona (verzija 1.3.0 i novija) server briše automatski najkasnije 90 dana od kada ga je aplikacija na tom telefonu poslednji put osvežila; token sačuvan uz profil (njega koriste i starije verzije) briše se najkasnije pri sledećoj odjavi, kad se na tom telefonu prijavi drugi nalog ili kad obrišeš nalog; dnevnik poslatih obaveštenja (sa tokenom, bez teksta) briše se posle 48 sati, a zapis o obaveštenju o poruci na Androidu (bez teksta) posle jednog dana</td></tr>
     <tr><td>Izveštaji o padovima (Sentry)</td><td>30 dana</td></tr>
     <tr><td>Mejlovi u vezi sa nalogom (Resend)</td><td>podaci o poslatom mejlu i dnevnik slanja kod Resend-a 30 dana</td></tr>
-    <tr><td>Mejlovi koje nam pošalješ (podrška)</td><td>u našem sanduču (Gmail) najduže 12 meseci od poslednje poruke u prepisci, pa ih brišemo; podaci o prosleđenim mejlovima kod ImprovMX-a 7 dana</td></tr>
+    <tr><td>Mejlovi koje nam pošalješ (podrška)</td><td>u našem sanduču (Gmail) najduže 12 meseci od poslednje poruke u prepisci, pa ih brišemo, osim kad nadležni organi nalažu da se čuvaju duže; podaci o prosleđenim mejlovima kod ImprovMX-a 7 dana</td></tr>
     <tr><td>Tehnički dnevnici zahteva sa IP adresom (Supabase)</td><td>7 dana</td></tr>
     <tr><td>Dnevnici servera mape (Stadia Maps)</td><td>oko 7 do 14 dana, po politici privatnosti Stadia Maps</td></tr>
     <tr><td>Rezervne kopije baze (Supabase)</td><td>dnevne kopije, 7 dana</td></tr>
@@ -795,8 +795,9 @@
       najstarijeg člana pri brisanju naloga vlasnika; zaštićene adrese za fajlove iz poruka u verziji 1.3.0
       (odeljci 2, 3, 5, 6, 7 i 9); smeštaj sajta (GitHub) i prijem mejlova podrške (ImprovMX) i osnov prenosa za njih i za
       izveštaje o padovima iz starijih verzija (odeljak 4); mejlovi podrške: šta obrađujemo, pravni osnov, primaoci (ImprovMX i
-      naše sanduče kod Google-a) i rok čuvanja (odeljci 2, 3, 4 i 5); token za obaveštenja koji pri odjavi nije obrisan briše
-      se najkasnije za 90 dana (odeljak 5). Rokovi: zapis prijave 12 meseci od zatvaranja, rezultati
+      naše sanduče kod Google-a) i rok čuvanja (odeljci 2, 3, 4 i 5); zapis tokena za obaveštenja koji pri odjavi nije obrisan
+      briše se najkasnije za 90 dana, a token uz profil najkasnije pri sledećoj odjavi, prijavi drugog naloga na tom telefonu ili
+      brisanju naloga (odeljak 5). Rokovi: zapis prijave 12 meseci od zatvaranja, rezultati
       automatske provere 30 dana (pod otvorenom prijavom do zatvaranja i još 30 dana), zapis o uklonjenoj fotografiji profila 30 dana, a sam fajl do brisanja naloga; niz dana zaredom raste samo od bodova (odeljci 2 i 5); proveru priča uključujemo najranije kad verzija 1.3.0 postane obavezna (odeljak 9). Prenos u SAD je usklađen sa članom 69.
       Zakona (odeljak 4).
       <a href="/privacy-2.3.6.html">Prethodna verzija 2.3.6</a>.
