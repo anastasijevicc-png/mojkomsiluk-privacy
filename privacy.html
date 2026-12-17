@@ -50,7 +50,12 @@
 <body>
 
   <h1>Politika privatnosti</h1>
-  <p class="subtitle">Moj Komšiluk &nbsp;·&nbsp; Verzija 2.3.6 &nbsp;·&nbsp; Poslednje ažuriranje: novembar 2026. &nbsp;·&nbsp; <a href="#najavljena-izmena">Najavljena izmena, kad verzija 1.3.0 aplikacije postane obavezna</a></p>
+  <p class="subtitle">Moj Komšiluk &nbsp;·&nbsp; Verzija 2.4.0 &nbsp;·&nbsp; Važi od [DATUM OBJAVE]</p>
+  <p class="napomena" id="vazi-za">
+    Ova verzija važi za sve verzije aplikacije. Gde se starije verzije aplikacije (1.2.0 i ranije) ponašaju drugačije,
+    to piše na tom mestu. Prethodna verzija: <a href="/privacy-2.3.6.html">2.3.6</a>. Šta se menja:
+    <a href="#istorija-izmena">Istorija izmena</a>.
+  </p>
 
   <div class="uvod">
     <p>
@@ -62,17 +67,17 @@
 
   <h2>1. Ko obrađuje tvoje podatke</h2>
   <p>
-    Rukovalac podacima je fizičko lice koje razvija i održava aplikaciju Moj Komšiluk,
-    sa kontaktom <a href="mailto:podrska@mojkomsiluk.com">podrska@mojkomsiluk.com</a>.
+    Rukovalac podacima je <strong>Vasilije Anastasijević</strong>, Beograd, Srbija, fizičko lice koje razvija i
+    održava aplikaciju Moj Komšiluk, sa kontaktom <a href="mailto:podrska@mojkomsiluk.com">podrska@mojkomsiluk.com</a>.
+    Lice za zaštitu podataka o ličnosti nije određeno.
   </p>
   <p>
-    Aplikacija je namenjena korisnicima u Srbiji, Bosni i Hercegovini, Crnoj Gori i
-    Severnoj Makedoniji. Obrada se vrši u skladu sa <strong>Zakonom o zaštiti podataka o
+    Aplikacija je za sada dostupna samo u Srbiji. Obrada se vrši u skladu sa <strong>Zakonom o zaštiti podataka o
     ličnosti Republike Srbije</strong> („Službeni glasnik RS", br. 87/2018).
   </p>
   <p class="napomena">
-    Za sva pitanja o privatnosti, zahteve za pristup ili brisanje — koristi isti e-mail.
-    Odgovaramo u roku od 30 dana, a najčešće isti ili sledeći dan. Zahtev za brisanje naloga obrađujemo
+    Za sva pitanja o privatnosti i za zahteve iz odeljka 6 koristi isti e-mail.
+    Odgovaramo bez odlaganja, a najkasnije u roku od 30 dana (odeljak 6). Zahtev za brisanje naloga obrađujemo
     u roku od 7 dana (odeljak 5).
   </p>
 
@@ -88,10 +93,11 @@
     <tr><td>Ime (ili nadimak)</td><td>prikazuje se uz tvoje objave i poruke</td><td>obavezno</td></tr>
     <tr><td>Korisničko ime (username)</td><td>da te komšije mogu naći u pretrazi</td><td>obavezno</td></tr>
     <tr><td>Datum rođenja</td><td>samo za proveru punoletstva pri registraciji — <strong>ne čuva se</strong></td><td>obavezno</td></tr>
-    <tr><td>Potvrda Uslova korišćenja</td><td>datum i vreme kada si prihvatio Uslove</td><td>obavezno</td></tr>
+    <tr><td>Potvrda Uslova korišćenja</td><td>datum i vreme kada si prihvatio Uslove (najstarija verzija aplikacije ga ne upisuje)</td><td>obavezno</td></tr>
+    <tr><td>Verzija dokumenata</td><td>koju verziju Uslova si prihvatio i koju verziju Politike si video, i kada (vreme servera); upisuje ga verzija 1.3.0 i novija</td><td>obavezno</td></tr>
     <tr><td>Fotografija profila</td><td>prikazuje se uz tvoje ime</td><td>opciono</td></tr>
     <tr><td>Opis „O meni"</td><td>prikazuje se na tvom profilu</td><td>opciono</td></tr>
-    <tr><td>Interesovanja</td><td>za funkciju „Srodna duša" — pronalaženje komšija sa sličnim interesovanjima</td><td>opciono</td></tr>
+    <tr><td>Interesovanja</td><td>za karticu „Komšija sličnih interesovanja" (ranije „Srodna duša") — pronalaženje komšija u blizini sa sličnim interesovanjima. Kartica radi samo ako je sam uključiš u Podešavanjima (u verziji 1.3.0 i novijoj), i predlaže samo komšije koji su je takođe uključili; oni vide tvoje ime, fotografiju profila, zajednička interesovanja i da si u blizini, ne i gde si. Interesovanja o deci (Deca/porodica, Igre sa decom, Čuvanje dece, Porodični izleti) ne koristimo za karticu ni za pretragu i drugima ih ne prikazujemo; vidiš ih samo ti i možeš da ih ukloniš. Za ovu karticu ne tražimo i ne obrađujemo pol, koga tražiš, seksualnu orijentaciju ni druge posebne vrste podataka</td><td>opciono</td></tr>
     <tr><td>Naselje / kraj</td><td>za rang listu komšiluka</td><td>opciono</td></tr>
     <tr><td>Broj telefona</td><td>samo ako ga sam upišeš na oglas ili događaj, kao kontakt</td><td>opciono</td></tr>
   </table>
@@ -104,29 +110,55 @@
       aplikacija ni ne traži dozvolu za pozadinsku lokaciju.
     </li>
     <li>
-      <strong>Objava sa lokacijom pokazuje tačnu tačku.</strong> Drugi korisnici je vide na mapi i na osnovu nje vide udaljenost.
+      <strong>Objave pomoći i Kontrole i događaji pokazuju tačnu tačku. Objave prodaje, druženja i obaveštenja i svi
+      oglasi pokazuju približnu lokaciju</strong>: umesto tačke koju izabereš čuvamo samo središte polja od oko
+      100&nbsp;m u kom se ona nalazi. Drugi korisnici tu tačku vide na mapi dok je objava aktivna i na osnovu
+      nje vide udaljenost (kod približne lokacije, u verziji 1.3.0 i novijoj, zaokruženu na 100&nbsp;m). Posle isteka objave njenu lokaciju brišemo (odeljak 5).
     </li>
     <li>
-      Koristi se za prikaz objava i događaja u tvojoj blizini, za oznaku „X m od tebe"
-      i za obaveštenje o novoj objavi u krugu od 500 metara.
+      Koristi se za prikaz objava i događaja u tvojoj blizini, za oznaku udaljenosti od tebe
+      i za obaveštenje o novoj objavi pomoći ili Kontrole u krugu od oko 500 metara.
     </li>
     <li>
-      Poslednja poznata pozicija se čuva uz tvoj profil da bismo mogli da izračunamo
-      udaljenost. Možeš je u svakom trenutku ukinuti ukidanjem dozvole u podešavanjima telefona.
+      Uz tvoj profil čuvamo samo <strong>približnu</strong> poslednju poziciju: središte polja od oko
+      100&nbsp;m u kom si poslednji put otvorio Početnu, nikad tačnu tačku. U verziji 1.3.0 i novijoj je drugima ne prikazujemo;
+      dok ne zatvorimo pristup toj koloni (posle obaveznog ažuriranja na verziju 1.3.0, jer je starije verzije koriste), prijavljeni
+      korisnik tu približnu poziciju tehnički može da pročita iz baze, van aplikacije.
+      Služi za obaveštenje o pomoći ili Kontroli u blizini i za udaljenost između tebe i drugih korisnika, koju računamo
+      na serveru, samo od kvadrata od oko 1&nbsp;km u kom se nalazite, zaokruženo na 500&nbsp;m. Ta udaljenost određuje
+      redosled priča i izbor na kartici „Komšija sličnih interesovanja" i u verziji 1.3.0 i novijoj se ne ispisuje. Starije verzije
+      aplikacije (1.2.0 i ranije) udaljenost računaju na telefonu, iz približne pozicije drugih korisnika: na kartici sličnih interesovanja
+      (u tim verzijama „Srodna duša") ispisuju udaljenost do komšije, a tako ređaju i traku priča.
+      Možeš je u svakom trenutku ukinuti ukidanjem dozvole u podešavanjima telefona: verzija 1.3.0 i novije tada
+      sačuvanu poziciju brišu pri sledećem otvaranju Početne. Pozicija starija od 2&nbsp;sata se ne koristi za
+      obaveštenje u blizini ni za karticu „Komšija sličnih interesovanja", ali dok se ne obriše, i dalje može da utiče
+      na redosled tvojih priča kod drugih.
     </li>
   </ul>
 
   <h3>Sadržaj koji sam kreiraš</h3>
   <ul>
-    <li>objave (tekst, fotografija, video, kategorija, lokacija)</li>
-    <li>komentari i odgovori na komentare, lajkovi i reakcije</li>
-    <li>priče — fotografija ili video, tekst preko slike, anketa</li>
-    <li>oglasi na Kupujem/Prodajem (naslov, opis, cena, fotografije, kontakt telefon)</li>
-    <li>događaji (naziv, opis, mesto, vreme, fotografije)</li>
+    <li>objave (tekst, do 10 fotografija i videa, kategorija, lokacija), uključujući anketu u objavi (Da/Ne) i glasove u njoj: drugi vide samo broj glasova, nikad ko je kako glasao, a autor ne dobija obaveštenje o glasu. Objava o izgubljenom ili nađenom ljubimcu (vrsta objave pomoći) traje 3 dana</li>
+    <li>nacrt nove objave, koji ostaje samo na tvom telefonu i ne šalje se nama dok ga ne objaviš</li>
+    <li>komentari i odgovori na komentare na objavama, slikama i događajima, lajkovi i reakcije. Ko je dao srce tvojoj objavi ili slici, drugi vide u listi „Sviđa se" (ime i fotografija profila)</li>
+    <li>priče — fotografija ili video, tekst preko slike, anketa i oznake komšija koje u priči pomeneš (@ime); autor priče vidi ko ju je pogledao i ko joj je dao srce</li>
+    <li>oglasi (naslov, opis, cena, fotografije, kontakt telefon)</li>
+    <li>događaji (naziv, opis, mesto, vreme, fotografije) i prijave dolaska na događaj</li>
     <li>poruke u razgovorima jedan na jedan i u grupama: tekst, fotografije, video, glasovne poruke</li>
-    <li>fotografije u galeriji profila, uz komentare i lajkove na njima</li>
-    <li>ocene komšija nakon završene pomoći</li>
-    <li>prijave neprikladnog sadržaja i spisak korisnika koje si blokirao</li>
+    <li>pozivi u grupu: u grupu te drugi korisnik može samo da pozove, a član postaješ tek kad prihvatiš poziv; dok ne prihvatiš, ne vidiš poruke grupe i drugi ne vide tebe kao člana. Čuvamo ko je koga pozvao i kada; poziv koji ne prihvatiš ni ne odbiješ ističe posle 30 dana</li>
+    <li>fotografije i video u galeriji profila (do 10 po stavci), uz komentare i lajkove na njima</li>
+    <li>objave koje sačuvaš (spisak „Sačuvano" vidiš samo ti)</li>
+    <li>ocene komšija nakon završene pomoći. Ocenu koju daš vide prijavljeni korisnici na profilu ocenjenog: tvoje ime, fotografiju profila, broj zvezdica i mesec. Komentar uz ocenu se ne prikazuje drugima.</li>
+    <li>ocene posle kupoprodaje preko oglasa: potvrda da je posao obavljen (obe strane je daju u aplikaciji), zvezdice (1–5), oznake, komentar do 300 znakova i jedan odgovor ocenjenog na ocenu. Ocena se drugima prikazuje kad obe strane ocene ili 7 dana posle prve ocene. Prijavljeni korisnici na profilu ocenjenog vide prosek i broj ocena, broj prodaja, a uz svaku ocenu ime i fotografiju profila onoga ko ju je dao, mesec, naslov oglasa, oznake i komentar (komentar tek kad prođe proveru iz odeljka 9). Sam posao (ko je s kim poslovao) vide samo njegove dve strane; drugi saznaju za njega samo kroz ocenu. Ako ne želiš da ovo postoji, ne potvrđuj posao u aplikaciji.</li>
+    <li>ocene organizatora događaja: ko je bio prijavljen na događaj, može posle termina, a najkasnije 24 sata posle njega, da organizatoru da zvezdice (1–5) i komentar do 300 znakova. Ocena se prikazuje na profilu organizatora, sa imenom i fotografijom profila onoga ko ju je dao, mesecom i nazivom događaja (komentar tek kad prođe proveru iz odeljka 9).</li>
+    <li>lista „Pouzdani prodavci u tvom kraju": komšije iz istog naselja (iz profila) sa najmanje 3 ocene kao prodavac i prosekom 4,5 ili više. Prosek se računa automatski i ne utiče na to da li možeš da koristiš aplikaciju.</li>
+    <li>praćenje drugih korisnika i zahtevi za praćenje (dok čekaju odgovor), glasovi da li je Kontrola još tu, prijave neprikladnog sadržaja i spisak korisnika koje si blokirao</li>
+    <li>rang lista komšiluka: bodovi za potvrđene dogovore o oglasima i dobijene ocene od 4 ili 5 zvezdica (i za prihvaćenu pomoć u starijim verzijama); u Podešavanjima možeš da se sakriješ sa rang liste (verzija 1.3.0 i novija)</li>
+    <li>pretraga (verzija 1.3.0 i novija): pretražuju se objave, aktivni oglasi, budući događaji i ljudi po imenu i korisničkom imenu; za ljude se prikazuju samo ime, fotografija profila i korisničko ime, a interesovanja i lokacija se ne pretražuju. Ono što upišeš u pretragu ne čuvamo uz tvoj nalog. Ako isključiš „Prikaži me u pretrazi ljudi“, ne nalaze te po imenu u pretrazi verzije 1.3.0 i novije; starije verzije aplikacije, dok se ne ažuriraju, i dalje mogu da te nađu po imenu</li>
+    <li>tvoja podešavanja vidljivosti i obaveštenja (verzija 1.3.0 i novija): da li se prikazuješ u pretrazi ljudi, na rang listi i ko vidi tvoj niz dana zaredom, koje vrste obaveštenja želiš, da li obaveštenje o poruci prikazuje tekst poruke, nedeljni sažetak i tihi sati</li>
+    <li>niz dana zaredom (vatrica): raste za svaki dan u kom dobiješ bod (potvrđen dogovor o oglasu, ocena posle pomoći od 4 ili 5 zvezdica, a u starijim verzijama i prihvaćena pomoć), a prekida se kad prođe ceo dan bez boda; otvaranjem aplikacije ni objavljivanjem ne raste. Vide ga i drugi korisnici, uz tvoje ime na objavama i na profilu; u verziji 1.3.0 i novijoj možeš da izabereš da ga vidiš samo ti</li>
+    <li>oznaka da je poruka pročitana i utišani razgovori i grupe</li>
+    <li>lista obaveštenja (zvonce): kopija obaveštenja koja su ti stigla (lajkovi, komentari, pratioci, ocene, događaji, grupe, uklonjen ili vraćen sadržaj), bez obaveštenja o porukama; vidiš je samo ti, u verziji 1.3.0 i novijoj</li>
   </ul>
 
   <h3>Tehnički podaci</h3>
@@ -136,35 +168,125 @@
       ti ne možemo poslati obaveštenje.
     </li>
     <li>
-      <strong>Podaci o padu aplikacije</strong> — vrsta greške i mesto u kodu, uz tvoj
-      interni identifikator naloga. Ne šalju se ni ime, ni e-mail, ni IP adresa, i
-      <strong>ne snimamo ekran</strong>.
+      <strong>Podaci o padu aplikacije</strong> — vrsta greške i mesto u kodu, podaci o uređaju i aplikaciji (na primer
+      model, verzija sistema i aplikacije, jezik, vremenska zona, veličina ekrana i memorija) i kratak trag poslednjih
+      radnji aplikacije pre greške (na primer koji je ekran otvoren i adrese zahteva prema serveru, bez sadržaja), uz tvoj
+      interni identifikator naloga. U verziji 1.3.0 i novijoj šalju se samo ako u Podešavanjima uključiš „Izveštaji o padovima“
+      (podrazumevano je isključeno), i to samo kad nastane greška ili pad; od verzije 1.3.0 podaci o tome kad je aplikacija pokrenuta
+      (sesije) se ne šalju. Verzija 1.2.0 šalje i početak i kraj sesije, a trag radnji može da sadrži i poruke iz dnevnika
+      aplikacije i pun upit zahteva (na primer tekst pretrage); najstarija verzija izveštaje o padu ne šalje. Ne šalju se ime ni e-mail, i <strong>ne snimamo ekran</strong>. IP adresu Sentry ne čuva
+      (odeljak 4).
     </li>
     <li>
-      <strong>IP adresa</strong> — vide je naši pružaoci usluga u trenutku zahteva
-      (to je neizbežno kod svake internet komunikacije). Mi je ne čuvamo u svojoj bazi.
+      <strong>Podaci o prijavi na nalog</strong> — usluga prijave (Supabase) uz tvoju prijavu (sesiju) čuva IP adresu i
+      podatke o aplikaciji i uređaju sa kog si se prijavio, radi bezbednosti naloga. Sesija se briše pri odjavi; sesija koja
+      je istekla može da ostane zapisana i posle toga (rok za to Supabase ne navodi).
+    </li>
+    <li>
+      <strong>IP adresa</strong> — vide je naši pružaoci usluga pri svakom zahtevu (to je neizbežno kod svake internet
+      komunikacije). Supabase je beleži u tehničkim dnevnicima zahteva, koji se brišu posle 7 dana, i uz sesiju (stavka
+      iznad). Koristi se samo za bezbednost i otklanjanje kvarova, ne za praćenje ni oglase.
+    </li>
+    <li>
+      <strong>Provera da nisi robot (hCaptcha)</strong> — pri prijavi, registraciji i zahtevu za novu lozinku, u verziji
+      1.3.0 i novijoj, kad je provera uključena, aplikacija prikaže proveru usluge hCaptcha. Ona dobija IP adresu, podatke o
+      uređaju i pregledaču i podatke o tome kako rešavaš proveru (na primer trajanje, pokrete, dodire i pritiske tastera), i
+      vraća potvrdu koju aplikacija šalje usluzi prijave (Supabase). Služi samo za zaštitu naloga od automatskih (lažnih)
+      registracija i zloupotrebe. Pravni osnov je naš legitimni interes (odeljak 3), pa za nju ne tražimo posebnu
+      saglasnost; na nju možeš da uložiš prigovor (odeljak 6). Ime, e-mail i sadržaj iz aplikacije hCaptcha-i ne šaljemo.
     </li>
   </ul>
+
+  <h3>Podaci na uređaju</h3>
+  <p>Na samom telefonu aplikacija čuva samo ono što joj treba da radi ono što si tražio:</p>
+  <ul>
+    <li><strong>Prijava (sesija)</strong> — da ne moraš da se prijavljuješ pri svakom otvaranju. Briše se pri odjavi.</li>
+    <li><strong>Keš</strong> — kratka kopija poslednjih poruka u razgovorima i podatak koje si grupe otvorio (da se označe
+      nepročitane), za brži prikaz; od verzije 1.3.0 se brišu pri odjavi. Slike koje si već video (i iz poruka) aplikacija
+      čuva u privremenoj memoriji; od verzije 1.3.0 se brišu pri odjavi, a u starijim verzijama ih sistem i aplikacija brišu
+      sami po potrebi. Video koji si već gledao aplikacija čuva u privremenoj memoriji do 256&nbsp;MB; on se ni u verziji
+      1.3.0 ne briše pri odjavi (planirano za sledeću verziju), nego ga sistem i aplikacija brišu sami po potrebi.</li>
+    <li><strong>Nacrt objave</strong> — kad izabereš da ga sačuvaš, i dok se objava sa više fotografija ili sa videom
+      šalje i proverava: kategorija, opis, izabrano mesto na mapi (ako si ga izabrao) i izabrane fotografije i video, dok ga ne objaviš ili odbaciš. Od verzije 1.3.0 se briše i pri odjavi.</li>
+    <li><strong>Podešavanja</strong> — tema, animacije mape, saveti koje si zatvorio i tvoji izbori o saglasnostima i
+      obaveštenjima, da te aplikacija ne pita ponovo, kao i spisak poslova koje si zatvorio na traci „Dogovoreno" i
+      oznaka odgovora poslatih iz obaveštenja (samo otisak, ne tekst), da se isti odgovor ne pošalje dvaput; ovo dvoje
+      ostaje i posle odjave, a vezano je za tvoj nalog. Aplikacija čuva i identifikator instalacije koji traže usluge
+      obaveštenja i izveštaja o padu, i privremene fajlove dok snimaš ili biraš fotografiju i video.</li>
+    <li><strong>Izveštaji o padu (Sentry)</strong> — kad nastane greška ili pad, aplikacija napravi izveštaj opisan gore
+      („Podaci o padu aplikacije") i, ako trenutno nema veze, kratko ga čuva na telefonu dok ga ne pošalje. U verziji 1.3.0 i
+      novijoj to radi samo ako si uključio „Izveštaji o padovima“ (pravni osnov je tvoja saglasnost, odeljak 3); starije verzije
+      to rade bez pitanja (legitimni interes: da pronađemo i popravimo greške). Od verzije 1.3.0 se ne šalju podaci o sesijama
+      (kad je aplikacija pokrenuta).</li>
+  </ul>
+  <p>Ovi podaci ne služe za oglase ni za praćenje, a aplikacija ne koristi alate za oglašavanje ni analitiku.</p>
+
+  <h3>Podaci o tebi koje objave drugi</h3>
+  <p>
+    Drugi korisnici mogu u objavi, komentaru, priči, oglasu, događaju ili poruci da napišu tvoje ime, da te označe (@ime)
+    ili da objave fotografiju ili video na kom se vidiš. Te podatke ne dobijamo od tebe, nego od korisnika koji ih je
+    objavio, i obrađujemo ih isto kao ostali sadržaj (odeljci 3, 4, 5 i&nbsp;9). Ako se ne slažeš, prijavi sadržaj u
+    aplikaciji ili piši na <a href="mailto:podrska@mojkomsiluk.com">podrska@mojkomsiluk.com</a>; postupamo kao u
+    <a href="/terms.html">Uslovima korišćenja</a>, tačka 3. Ovo važi i ako nemaš nalog.
+  </p>
 
   <h2>3. Pravni osnov obrade</h2>
   <div class="tabela-omot">
   <table>
     <tr><th>Šta</th><th>Pravni osnov</th></tr>
     <tr>
-      <td>nalog, objave, poruke, oglasi, događaji — sve osnovne funkcije</td>
+      <td>nalog, objave, poruke, oglasi, događaji — sve osnovne funkcije, uključujući niz dana zaredom i rang listu naselja, interesovanja i karticu „Komšija sličnih interesovanja", potvrdu da je poruka
+          pročitana, utišane razgovore, podatke o prijavi na nalog i mejlove u vezi sa nalogom (na primer oporavak lozinke)</td>
       <td><strong>izvršenje ugovora</strong> (Uslovi korišćenja koje si prihvatio)</td>
     </tr>
     <tr>
-      <td>lokacija, fotografije, mikrofon, obaveštenja</td>
+      <td>lokacija, fotografije (i upis u galeriju telefona kad sačuvaš priču), mikrofon (zvuk u videu koji snimiš u aplikaciji i glasovne poruke), obaveštenja</td>
       <td><strong>tvoja saglasnost</strong> — data kroz dozvolu u telefonu, i možeš je povući u svakom trenutku</td>
     </tr>
     <tr>
-      <td>moderacija sadržaja, prijave, isključivanje naloga, zaštita od spama</td>
-      <td><strong>legitimni interes</strong> — bezbednost korisnika i ispunjenje obaveza prema Apple-u i Google-u</td>
+      <td>automatska provera sadržaja (OpenAI)</td>
+      <td><strong>U verziji 1.3.0 i novijoj: tvoja saglasnost</strong> (član 12. stav 1. tačka 1. Zakona), izričita, u
+          aplikaciji, koju menjaš u Podešavanjima (za slike iz videa posebna saglasnost). Bez nje i dalje objavljuješ i menjaš sadržaj (izuzetak: odeljak 9);
+          tvoj sadržaj tada ne šaljemo usluzi OpenAI, nego ga proveravaju filter reči i administrator (red ispod i odeljak 9).<br>
+          <strong>U starijim verzijama aplikacije (1.2.0 i ranije), dok se ne ažuriraju: izvršenje ugovora</strong> (član 12.
+          stav 1. tačka 2. Zakona): automatsku proveru predviđa tačka 4 Uslova korišćenja verzije 2.1.3, koji za te korisnike
+          važe dok u verziji 1.3.0 ne prihvate nove (Uslovi, uvod). Tada idu na proveru samo tekst i fotografije objava, komentari na objavama i tekst i
+          fotografije oglasa; ostalo iz odeljka 9 samo uz saglasnost. Ako si proveru izričito odbio, ne šaljemo ništa. Prenos u SAD:
+          <a href="#prenos">odeljak 4</a>.</td>
+    </tr>
+    <tr>
+      <td>ocene posle kupoprodaje i ocene organizatora događaja, i njihov prikaz drugim korisnicima</td>
+      <td><strong>legitimni interes</strong> — da komšije mogu da procene pouzdanost prodavca, kupca i organizatora i da se smanje prevare; na prikaz možeš da uložiš prigovor (odeljak 6)</td>
+    </tr>
+    <tr>
+      <td>moderacija sadržaja (filter reči na našem serveru, pregled i odluke administratora; za automatsku proveru usluge OpenAI važi red iznad), prijave, isključivanje naloga, zaštita od spama</td>
+      <td><strong>legitimni interes</strong> — bezbednost korisnika i ispunjenje obaveza prema Apple-u i Google-u; možeš da uložiš prigovor (odeljak 6)</td>
+    </tr>
+    <tr>
+      <td>provera da nisi robot (hCaptcha) pri prijavi, registraciji i zahtevu za novu lozinku</td>
+      <td><strong>legitimni interes</strong> (član 12. stav 1. tačka 6. Zakona) — zaštita naloga i usluge od automatskih (lažnih) naloga i zloupotrebe; možeš da uložiš prigovor (odeljak 6)</td>
+    </tr>
+    <tr>
+      <td>obaveštenja komšijama u krugu: o novoj objavi pomoći ili Kontrole (oko 500 m) i o izgubljenom ili nađenom ljubimcu (oko 2 km), i izbor primalaca po približnoj poziciji uz profil</td>
+      <td><strong>izvršenje ugovora</strong> (član 12. stav 1. tačka 2. Zakona; Uslovi korišćenja), a podredno <strong>legitimni interes</strong> (tačka 6) — bezbednost i uzajamna pomoć komšija. To su obaveštenja o usluzi, ne reklame. Prigovor ostvaruješ tako što tu vrstu obaveštenja isključiš u Podešavanjima obaveštenja (verzija 1.3.0 i novija) ili isključiš obaveštenja u telefonu</td>
+    </tr>
+    <tr>
+      <td>izveštaji o greškama i padovima (Sentry)</td>
+      <td><strong>U verziji 1.3.0 i novijoj: tvoja saglasnost</strong> (član 12. stav 1. tačka 1. Zakona), koju daješ uključivanjem
+          „Izveštaji o padovima“ u Podešavanjima (podrazumevano je isključeno) i povlačiš isključivanjem. <strong>U starijim
+          verzijama (1.2.0 i ranije): legitimni interes</strong> — da pronađemo i popravimo greške; možeš da uložiš prigovor (odeljak 6)</td>
+    </tr>
+    <tr>
+      <td>evidencija saglasnosti za automatsku proveru (i posle brisanja naloga)</td>
+      <td><strong>legitimni interes</strong> — da možemo da dokažemo da je saglasnost postojala (Zakon, član 15. stav 1)</td>
+    </tr>
+    <tr>
+      <td>čuvanje sadržaja pod prijavom, dokaza i e-mail adrese posle brisanja naloga; evidencija prijava nadležnima</td>
+      <td><strong>legitimni interes</strong> — bezbednost korisnika i podnošenje, ostvarivanje ili odbrana pravnog zahteva, a kod sumnje na zloupotrebu dece i saradnja sa nadležnim organima</td>
     </tr>
     <tr>
       <td>provera punoletstva</td>
-      <td><strong>zakonska obaveza</strong> i zaštita dece</td>
+      <td><strong>izvršenje ugovora</strong> (Uslovi, tačka 1) i <strong>legitimni interes</strong> — zaštita maloletnih</td>
     </tr>
   </table>
   </div>
@@ -176,68 +298,175 @@
   </p>
   <div class="tabela-omot">
   <table>
-    <tr><th>Obrađivač</th><th>Šta mu ide</th><th>Gde se obrađuje</th></tr>
+    <tr><th>Primalac</th><th>Šta mu ide</th><th>Gde se obrađuje</th></tr>
     <tr>
       <td><strong>Supabase</strong><br>(baza, nalozi, fajlovi)</td>
-      <td>svi podaci iz tačke 2</td>
-      <td>Evropska unija</td>
+      <td>svi podaci iz odeljka 2</td>
+      <td>Irska (EU); podrška Supabase-a i mreža za isporuku fajlova mogu pristupati podacima i iz SAD</td>
     </tr>
     <tr>
       <td><strong>Expo (EAS)</strong><br>isporuka obaveštenja</td>
-      <td>token za obaveštenja i <strong>tekst samog obaveštenja</strong> (npr. početak poruke)</td>
+      <td>token za obaveštenja (pri dobijanju tokena i IP adresa i identifikator instalacije) i <strong>tekst samog obaveštenja</strong>: na primer početak poruke ili komentara, naziv grupe ili događaja, ime komšije koji ti je lajkovao objavu, komentarisao, pomenuo te u priči, zapratio te, ocenio te, prijavio se na tvoj događaj ili te pozvao u grupu (u starijim verzijama: dodao u grupu), da je organizator promenio termin ili mesto ili otkazao događaj na koji si prijavljen, da je neko komentarisao tvoj događaj ili odgovorio na tvoj komentar na događaju, i naziv oglasa koji ističe. Iz jedne poruke ide najviše 100 znakova teksta; na Androidu se uzastopne poruke istog pošiljaoca iz poslednjeg minuta spajaju u jedno obaveštenje (do 500 znakova). Ako u Podešavanjima obaveštenja isključiš „Prikaži tekst poruke“ (verzija 1.3.0 i novija; podrazumevano je uključeno), obaveštenje o poruci kaže samo „Nova poruka“, bez teksta (u grupi i bez imena pošiljaoca). Komšijama u krugu od oko 500 metara obaveštenje o novoj objavi pomoći ili Kontrole, a u krugu od oko 2&nbsp;km o izgubljenom ili nađenom ljubimcu (najviše jednom dnevno po autoru), nosi tvoje ime i početak teksta objave (do 100 znakova). Nedeljni sažetak, ako ga uključiš, sadrži samo brojeve (nove objave, oglasi i događaji u tvom kraju). Poziv u grupu nosi ime onoga ko poziva, bez naziva grupe</td>
       <td>Sjedinjene Američke Države</td>
     </tr>
     <tr>
       <td><strong>Google / Firebase</strong><br>isporuka obaveštenja na Android</td>
-      <td>token uređaja i sadržaj obaveštenja</td>
+      <td>token uređaja (pri dobijanju tokena i IP adresa i identifikator instalacije) i sadržaj obaveštenja (isti kao u redu iznad). Na Androidu, od verzije 1.3.0 aplikacije, obaveštenje o poruci stiže kao podatak (ime pošiljaoca, naziv grupe i tekst; bez teksta ako si isključio „Prikaži tekst poruke“), a prikazuje ga sama aplikacija</td>
       <td>SAD i EU</td>
     </tr>
     <tr>
       <td><strong>Apple</strong><br>isporuka obaveštenja na iPhone</td>
-      <td>token uređaja i sadržaj obaveštenja</td>
+      <td>token uređaja i sadržaj obaveštenja (isti kao u redu „Expo")</td>
+      <td>SAD</td>
+    </tr>
+    <tr>
+      <td><strong>Resend</strong><br>slanje mejlova u vezi sa nalogom</td>
+      <td>tvoja e-mail adresa i sadržaj mejla (na primer link ili kod za oporavak lozinke). Mejl stiže sa adrese noreply@mojkomsiluk.com, preko servera smtp.resend.com. Resend čuva podatke o poslatom mejlu i dnevnik slanja 30 dana</td>
       <td>SAD</td>
     </tr>
     <tr>
       <td><strong>OpenStreetMap Nominatim</strong><br>naziv mesta iz lokacije</td>
-      <td>tačne koordinate i IP adresa, kad sam tražiš mesto preko trenutne lokacije (profil, oglas)</td>
-      <td>OpenStreetMap Foundation</td>
+      <td>koordinate zaokružene na tri decimale (polje od oko 110&nbsp;×&nbsp;80&nbsp;m, nikad tačna tačka) i IP adresa, samo kad sam tražiš naziv mesta preko trenutne lokacije (profil, oglas). Ime i nalog se ne šalju. Starije verzije aplikacije (1.2.0 i ranije) u tom slučaju šalju tačne koordinate</td>
+      <td>OpenStreetMap Foundation, Ujedinjeno Kraljevstvo</td>
     </tr>
     <tr>
       <td><strong>unpkg</strong><br>skripte za prikaz mape</td>
-      <td>IP adresa, pri otvaranju mape</td>
+      <td>IP adresa, pri otvaranju mape i birača lokacije</td>
       <td>mreža servera u više država</td>
     </tr>
     <tr>
       <td><strong>Stadia Maps</strong><br>podloga za mapu</td>
-      <td>koordinate dela mape koji gledaš i IP adresa tvog uređaja</td>
-      <td>EU i SAD</td>
+      <td>koordinate dela mape koji gledaš i IP adresa tvog uređaja, pri učitavanju mape. Verzija 1.3.0 i novija mapu učitava sa evropskih servera Stadia Maps (tiles-eu.stadiamaps.com); starije verzije sa opšte adrese (tiles.stadiamaps.com), koja može da odgovori i sa servera van EU, uključujući SAD. Po politici privatnosti Stadia Maps, dnevnici servera se čuvaju oko 7 do 14 dana</td>
+      <td>EU (verzija 1.3.0 i novija); EU ili SAD (starije verzije)</td>
     </tr>
     <tr>
       <td><strong>OpenAI</strong><br>automatska provera sadržaja</td>
-      <td><strong>tekst i fotografije objava, tekst i fotografije oglasa, uključujući naslovnu sliku, tekst komentara na objavama, kao i ime, opis i fotografija profila</strong>, radi otkrivanja nedozvoljenog sadržaja. Kad verzija 1.3.0 aplikacije postane obavezna, i slike u galeriji profila i komentari na njima, a sve navedeno samo od korisnika koji su dali saglasnost (<a href="#najavljena-izmena">vidi odeljak 10</a>).</td>
+      <td>sadržaj iz odeljka 9, radi otkrivanja nedozvoljenog sadržaja: <strong>tekst i fotografije objava; do četiri slike iz svakog videa (sličica i tri kadra) u objavi i u galeriji profila, samo uz posebnu saglasnost za video; tekst i sve fotografije oglasa, uključujući naslovnu; tekst komentara na objavama; slike u galeriji profila i komentari na njima; fotografija, tekst i anketa u pričama; naziv, opis, mesto i fotografije događaja i komentari na događajima; tekst ocena posle kupoprodaje, odgovora na njih i ocena organizatora događaja; slika grupe; ime, opis i fotografija profila</strong> (korisničko ime ne). Fotografije se šalju kao adresa fajla, sa koje ih OpenAI preuzme. Ne šalju se poruke, zvuk videa, sam snimak videa, video u pričama, video za koji nisi dao posebnu saglasnost, priče sačuvane samo u Uspomene ni naziv grupe. Ko i kada šta šalje: odeljak 9</td>
       <td>Sjedinjene Američke Države</td>
     </tr>
     <tr>
       <td><strong>Sentry</strong><br>izveštaji o padovima</td>
-      <td>vrsta greške i mesto u kodu, uz interni identifikator naloga.
-          <strong>Ekran se ne snima.</strong> Ne šalju se ni ime, ni e-adresa,
-          ni IP adresa.</td>
-      <td>Evropska unija (Nemačka)</td>
+      <td>podaci iz odeljka 2 („Podaci o padu aplikacije"), samo kad nastane greška ili pad, a u verziji 1.3.0 i novijoj samo ako si uključio „Izveštaji o padovima“. Podaci o sesijama se ne šalju.
+          <strong>Ekran se ne snima.</strong> Ne šalju se ime ni e-adresa. Uključeno je da Sentry ne čuva IP adresu (iz nje
+          odredi samo približnu državu i grad) i da iz izveštaja briše podatke koji liče na lozinke, ključeve i slično. Sentry
+          ove podatke ne koristi u svoje svrhe i ne deli ih</td>
+      <td>EU (Nemačka); podaci o nalogu i podrška u SAD</td>
+    </tr>
+    <tr>
+      <td><strong>hCaptcha</strong> (Intuition Machines, Inc.)<br>provera da nisi robot</td>
+      <td>IP adresa, podaci o uređaju i pregledaču i podaci o rešavanju provere (odeljak 2, „Tehnički podaci"), samo pri prijavi, registraciji i zahtevu za novu lozinku, u verziji 1.3.0 i novijoj, kad je provera uključena</td>
+      <td>Sjedinjene Američke Države</td>
+    </tr>
+    <tr>
+      <td><strong>GitHub</strong> (GitHub Pages)<br>smeštaj ovog sajta (mojkomsiluk.com)</td>
+      <td>IP adresa i podaci pregledača, kad otvoriš sajt (na primer ovu Politiku iz aplikacije)</td>
+      <td>Sjedinjene Američke Države (mreža servera u više država)</td>
+    </tr>
+    <tr>
+      <td><strong>ImprovMX</strong><br>prijem mejlova poslatih na podrska@mojkomsiluk.com</td>
+      <td>tvoja e-mail adresa i sadržaj mejla koji nam pošalješ</td>
+      <td>[IMPROVMX-DRŽAVA]</td>
     </tr>
   </table>
   </div>
   <p>
-    Za prenos u Sjedinjene Američke Države koriste se standardne ugovorne klauzule
-    odnosno odgovarajući mehanizmi predviđeni zakonom.
+    Kad na objavi, oglasu ili događaju izabereš putanju do mesta, aplikacija tačku tog mesta (ne tvoju lokaciju) i naziv
+    predaje aplikaciji za navigaciju koju sam izabereš na telefonu (na primer Google ili Apple mape): kod objave u verziji
+    1.3.0 i novijoj samo naziv kategorije (u starijim verzijama početak teksta objave), kod oglasa naslov, kod događaja
+    naziv. Dalje ih ta aplikacija obrađuje po svojim pravilima.
+  </p>
+
+  <h3 id="prenos">Prenos podataka u druge države</h3>
+  <p>
+    <strong>Irska, Nemačka i druge države EU i Ujedinjeno Kraljevstvo</strong> (čuvanje podataka kod Supabase-a i Sentry-ja,
+    OpenStreetMap Foundation, evropski serveri Stadia Maps; za pristup iz SAD vidi niže): to su države za koje se po Zakonu o zaštiti podataka o ličnosti (član 64. stav 2) smatra da obezbeđuju
+    primeren nivo zaštite (navedene su u Listi država koju je utvrdila Vlada, „Službeni glasnik RS", br. 55/2019, deo I), pa za
+    prenos tamo ne treba posebno odobrenje.
   </p>
   <p>
-    <strong>O izveštajima o padovima.</strong> Kada aplikacija pukne, šalje se opis
+    <strong>Sjedinjene Američke Države.</strong> Za Sjedinjene Američke Države u Srbiji ne postoji važeća odluka o primerenom
+    nivou zaštite za usluge koje koristimo, pa se prenos zasniva na članu 69. Zakona o zaštiti podataka o ličnosti:
+  </p>
+  <ul>
+    <li><strong>Supabase</strong> (podrška i mreža za isporuku fajlova; podaci se čuvaju u Irskoj), <strong>Google</strong>
+      (isporuka obaveštenja na Android), <strong>Expo</strong> (650 Industries, Inc., slanje obaveštenja), <strong>Apple</strong>
+      (isporuka obaveštenja na iPhone) i <strong>Resend</strong> (e-pošta za nalog, na primer oporavak lozinke): prenos je
+      neophodan za izvršenje ugovora sa tobom (član 69. stav 1. tačka 2. Zakona), jer bez njih nalog, aplikacija i obaveštenja
+      ne rade. Obaveštenje može da sadrži i početak poruke koju si dobio; to možeš da isključiš u Podešavanjima obaveštenja
+      („Prikaži tekst poruke“). Ako ne želiš prenos preko Google-a, Expo-a i Apple-a, isključi obaveštenja za
+      Moj Komšiluk u podešavanjima telefona; aplikacija i dalje radi, samo bez obaveštenja.</li>
+    <li><strong>hCaptcha</strong> (Intuition Machines, Inc., zaštita prijave, registracije i oporavka lozinke od automatskih naloga):
+      prenos je neophodan za izvršenje ugovora sa tobom (član 69. stav 1. tačka 2. Zakona), jer bez te zaštite ne možemo
+      bezbedno da otvaramo naloge.</li>
+    <li><strong>Sentry</strong> (Functional Software, Inc.): izveštaji o padovima čuvaju se u Evropskoj uniji, a podaci o našem
+      nalogu kod Sentry-ja i podrška su u SAD. Izveštaje šaljemo samo ako to uključiš u Podešavanjima; uključivanjem pristaješ
+      i na ovaj prenos (član 69. stav 1. tačka 1. Zakona). Isključivanjem slanje prestaje. (Starije verzije aplikacije, 1.2.0 i
+      ranije, izveštaje o padovima šalju bez pitanja; i oni se čuvaju u Evropskoj uniji, a za pristup iz SAD (podaci o našem
+      nalogu kod Sentry-ja i podrška) prenos je neophodan za izvršenje ugovora sa tobom (član 69. stav 1. tačka 2. Zakona), do dana
+      kad verzija 1.3.0 postane obavezna.)</li>
+    <li><strong>GitHub</strong> (GitHub Pages, smeštaj ovog sajta) i <strong>ImprovMX</strong> (prijem mejlova poslatih na
+      podrska@mojkomsiluk.com), ako se podaci obrađuju van Evropske unije: prenos je neophodan za izvršenje ugovora sa tobom
+      (član 69. stav 1. tačka 2. Zakona), jer bez njih ne možeš da pročitaš ova pravila ni da nam pišeš.</li>
+  </ul>
+  <p>
+    <strong>Rizici:</strong> za SAD ne postoji odluka o primerenom nivou zaštite; tamošnji organi mogu imati pristup podacima
+    po američkim zakonima, a svoja prava možeš teže da ostvariš. <strong>Dodatna zaštita:</strong> Google LLC, 650 Industries,
+    Inc. (Expo), Plus Five Five, Inc. (Resend), Functional Software, Inc. (Sentry) i Intuition Machines, Inc. (hCaptcha) imaju
+    sertifikat EU-U.S. Data Privacy Framework (spisak na
+    <a href="https://www.dataprivacyframework.gov/list">dataprivacyframework.gov/list</a>, provereno [DATUM PROVERE]). To je
+    dodatna zaštita, a ne osnov prenosa po našem Zakonu.
+  </p>
+  <p>
+    <strong>OpenAI (automatska provera).</strong> OpenAI, u SAD, nema sertifikat Data Privacy Framework (provereno
+    [DATUM PROVERE]), a za njega ne postoji odluka o primerenom nivou zaštite ni druge mere zaštite iz Zakona. Zato:
+  </p>
+  <ul>
+    <li><strong>u verziji 1.3.0 i novijoj</strong> obrada se zasniva na tvom pristanku (član 12. stav 1. tačka 1. Zakona), a
+      sadržaj šaljemo samo uz tvoj <strong>izričit pristanak</strong> na prenos (član 69. stav 1. tačka 1. Zakona). Pre pristanka aplikacija ti kaže šta se šalje i koji su rizici: tamošnji organi
+      mogu imati pristup podacima po američkim zakonima, a svoja prava možeš teže da ostvariš. Pristanak povlačiš u
+      Podešavanjima aplikacije; bez njega i posle povlačenja OpenAI-ju ne šaljemo ništa;</li>
+    <li><strong>u starijim verzijama aplikacije (1.2.0 i ranije), samo dok se ne ažuriraju</strong>, za korisnike koji o
+      proveri nisu odlučili, tekst i fotografije objava, komentari na objavama i tekst i fotografije oglasa obrađuju se jer je
+      to neophodno za izvršenje ugovora (član 12. stav 1. tačka 2. Zakona; Uslovi korišćenja verzije 2.1.3, tačka 4), a
+      prenos je neophodan za izvršenje tog ugovora (član 69. stav 1. tačka 2. Zakona). Kad verzija
+      1.3.0 postane obavezna, važi samo pristanak iz prethodne tačke.</li>
+  </ul>
+  <p>
+    Po dokumentaciji OpenAI-ja (<a href="https://developers.openai.com/api/docs/guides/your-data">developers.openai.com/api/docs/guides/your-data</a>,
+    pročitano 27.&nbsp;11.&nbsp;2026.), sadržaj poslat na proveru (usluga „moderations") OpenAI ne čuva radi praćenja
+    zloupotreba, ne čuva ga kao stanje aplikacije i ne koristi ga za učenje modela. Rezultat provere čuvamo mi, uz sadržaj
+    (odeljak 9).
+  </p>
+  <p>
+    <strong>unpkg (sve verzije) i Stadia Maps (starije verzije).</strong> unpkg (skripte mape) odgovara sa servera u više
+    država, a starije verzije aplikacije podlogu mape učitavaju sa opšte adrese Stadia Maps, koja može da odgovori i sa
+    servera u SAD. unpkg-u ide samo IP adresa, a Stadia Maps-u IP adresa i deo mape koji gledaš, i to zato što je neophodno
+    da ti prikažemo mapu koju si otvorio (član 69. stav 1. tačka 2. Zakona).
+  </p>
+  <p>
+    Ugovori o obradi podataka su javni na sajtovima pružalaca:
+    <a href="https://supabase.com/legal/dpa">Supabase</a>,
+    <a href="https://openai.com/policies/data-processing-addendum/">OpenAI</a>,
+    <a href="https://firebase.google.com/terms/data-processing-terms">Google</a>,
+    <a href="https://resend.com/legal/dpa">Resend</a>,
+    <a href="https://sentry.io/legal/dpa/">Sentry</a>,
+    <a href="https://stadiamaps.com/legal/data-processing-addendum/">Stadia Maps</a>,
+    <a href="https://www.hcaptcha.com/gdpr">hCaptcha</a>.
+    Expo ugovor o obradi ne objavljuje javno, nego ga daje na zahtev (<a href="https://expo.dev/trust">expo.dev/trust</a>).
+    Kopiju možeš da tražiš na <a href="mailto:podrska@mojkomsiluk.com">podrska@mojkomsiluk.com</a>.
+  </p>
+  <p>
+    <strong>O izveštajima o padovima.</strong> Kada aplikacija pukne (u verziji 1.3.0 i novijoj samo ako si uključio
+    „Izveštaji o padovima“), šalje se opis
     greške i mesto u kodu na kom je nastala, zajedno sa internim identifikatorom
-    tvog naloga — da bismo mogli da povežemo prijavu „meni puca" sa stvarnom
-    greškom. <strong>Snimanje ekrana (tzv. session replay) nije uključeno</strong>,
-    pa ni jedan snimak ili slika tvog ekrana nikada ne nastaje niti se prenosi.
-    Ovi izveštaji se obrađuju i čuvaju <strong>u Evropskoj uniji</strong>, pa za
-    njih nema prenosa izvan EU.
+    tvog naloga, a uz to i podaci iz odeljka 2 — da bismo mogli da
+    povežemo prijavu „meni puca" sa stvarnom greškom. Bez greške ili pada ništa se ne šalje: praćenje
+    sesija (kad je aplikacija pokrenuta) je isključeno. <strong>Snimanje ekrana (tzv. session replay) nije uključeno</strong>,
+    pa se uz izveštaj nikada ne šalje snimak ni slika tvog ekrana. (Kad sam izabereš „Sačuvaj na
+    telefon" na svojoj priči, aplikacija upiše priču (fotografiju, sliku sa tekstom ili video) samo u galeriju
+    tvog telefona i nigde je ne šalje.)
+    Ovi izveštaji se čuvaju <strong>u Evropskoj uniji</strong>; podaci o našem nalogu kod Sentry-ja (podešavanja projekta, ne tvoji podaci) i podrška su u SAD
+    (odeljak „Prenos podataka u druge države“).
   </p>
   <p class="napomena">
     Podatke dostavljamo i državnim organima, ali samo na osnovu obrazloženog zahteva
@@ -250,21 +479,55 @@
     <tr><th>Podatak</th><th>Rok</th></tr>
     <tr><td>Nalog i profil</td><td>dok ne obrišeš nalog</td></tr>
     <tr><td>Datum rođenja</td><td><strong>ne čuva se</strong> — proverava se samo u trenutku registracije</td></tr>
-    <tr><td>Objave</td><td>od <strong>2 do 24 sata</strong>, zavisno od kategorije (pomoć 2 h, druženje i kontrola 4 h, obaveštenje 8 h, prodaja 24 h), pa se brišu automatski. Kontrola nestaje i ranije, kad je tri korisnika označe kao prošlu</td></tr>
-    <tr><td>Priče</td><td>nestaju iz trake posle <strong>24 sata</strong>, ali ti ostaju u „Uspomenama“. Fotografija ili video se čuvaju <strong>30 dana</strong>, pa se brišu automatski.</td></tr>
-    <tr><td>Oglasi na Kupujem/Prodajem</td><td><strong>30 dana</strong>, pa se brišu sa svim fotografijama. Nedovršen oglas se briše posle 24 sata.</td></tr>
-    <tr><td>Događaji</td><td><strong>24 sata</strong> posle vremena događaja, a ako vreme nije upisano, 24 sata od objave, pa se brišu automatski. Događaj pod prijavom ostaje do kraja obrade prijave, a kod sumnje na zloupotrebu dece i duže.</td></tr>
-    <tr><td>Poruke i razgovori</td><td>dok ih ti ne obrišeš ili dok ne obrišeš nalog — <strong>ne brišu se automatski</strong>, osim razgovora započetog iz objave u starijim verzijama aplikacije, koji nestaje kad objava istekne. Kad obrišeš poruku ili razgovor, odmah nestaje iz aplikacije; priložena fotografija, video ili glasovna poruka se uklanja iz skladišta odmah ili redovnim čišćenjem, po pravilu u roku od dve nedelje.</td></tr>
-    <tr><td>Fotografije u galeriji profila</td><td>dok ih ti ne obrišeš</td></tr>
-    <tr><td>Prijave sadržaja</td><td>čuvaju se i posle obrade, kao evidencija o postupanju. Kad verzija 1.3.0 aplikacije postane obavezna, sadržaj pod prijavom čuva se i posle brisanja naloga, u rokovima iz odeljka 5. Ako je taj sadržaj već bio obrisan, ili ako postoji označena sumnja na zloupotrebu dece, u istim rokovima mogu da se čuvaju i ostali fajlovi iz naloga, kako piše u odeljku 5.</td></tr>
-    <tr><td>Token za obaveštenja</td><td>briše se pri odjavi</td></tr>
-    <tr><td>Izveštaji o padovima</td><td>90 dana</td></tr>
+    <tr><td>Objave</td><td>aktivne su od <strong>2 sata do 3 dana</strong>, zavisno od kategorije (pomoć 2 h, druženje i kontrola 4 h, obaveštenje 8 h, prodaja 24 h, izgubljen ili nađen ljubimac 3 dana), pa se brišu automatski, u redovnom čišćenju, u roku od nekoliko minuta posle isteka, zajedno sa lokacijom; priložene fotografije i video uklanjaju se iz skladišta naknadno. Izuzetak: objava pod otvorenom prijavom ili kod sumnje na zloupotrebu dece ostaje do kraja obrade. Kontrola nestaje i ranije, kad je tri korisnika označe kao prošlu. Objavu možeš i sam da obrišeš ranije. Ako ovo promenimo (na primer da istekle objave ostaju u istoriji na profilu), prvo ćemo izmeniti ovu politiku i obavestiti te u aplikaciji.</td></tr>
+    <tr><td>Priče</td><td>nestaju iz trake posle <strong>24 sata</strong>, ali ti ostaju u „Uspomenama“. Priču možeš da sačuvaš i samo u Uspomene, bez objave; nju vidiš samo ti, ne ide na automatsku proveru; u verziji 1.3.0 i novijoj aplikacija te i pre nje pita za saglasnost iz odeljka 9 (jer se fajl otprema isto kao kod objave), ali se priča čuva i ako je odbiješ. Fotografija ili video se čuvaju <strong>30 dana</strong>, pa se brišu automatski, zajedno sa oznakama. Priča pod otvorenom prijavom ostaje do kraja obrade prijave, a kod sumnje na zloupotrebu dece i duže.</td></tr>
+    <tr><td>Oglasi</td><td><strong>30 dana</strong>, pa se brišu sa svim fotografijama. Nedovršen oglas se briše posle 24 sata.</td></tr>
+    <tr><td>Događaji</td><td><strong>24 sata</strong> posle vremena događaja, a ako vreme nije upisano, 24 sata od objave, pa se brišu automatski. Događaj pod prijavom, ili događaj na kom je prijavljen komentar, ostaje do kraja obrade prijave, a kod sumnje na zloupotrebu dece i duže.</td></tr>
+    <tr><td>Komentari na događaju</td><td>brišu se kad se obriše događaj (automatski 24 sata posle termina, ili kad ga organizator obriše) ili nalog autora. Dok traje otvorena prijava komentara, ni komentar ni događaj ne mogu da se obrišu, do kraja obrade prijave.</td></tr>
+    <tr><td>Poruke i razgovori</td><td>dok ih ti ne obrišeš ili dok ne obrišeš nalog — <strong>ne brišu se automatski</strong>, osim razgovora koji je najstarija verzija aplikacije (pre 1.2.0) otvorila sa mape uz objavu pomoći, prodaje ili druženja: on nestaje kad objava istekne ili se obriše. Kad obrišeš poruku ili razgovor, odmah nestaje iz aplikacije; priložena fotografija, video ili glasovna poruka se uklanja iz skladišta odmah ili redovnim čišćenjem, po pravilu u roku od dve nedelje. Kad objava, priča, oglas ili događaj nestane (obrišeš ga ti ili administrator, sakrije ga provera, ili priči istekne rok), njegova kopija u porukama u kojima je podeljen ili na koji je neko odgovorio zamenjuje se natpisom da više nije dostupan; tekst koji je pošiljalac sam napisao ostaje.</td></tr>
+    <tr><td>Fotografije i video u galeriji profila</td><td>dok ih ti ne obrišeš. Komentari na njima čuvaju se dok ih ne obrišeš ti ili vlasnik slike, ili dok se slika ne obriše. Dok je otvorena prijava na stavku galerije ili komentar na njoj, oni ne mogu da se obrišu, do kraja obrade prijave</td></tr>
+    <tr><td>Ocene posle pomoći</td><td>dok ne obrišeš nalog ti ili onaj koga si ocenio</td></tr>
+    <tr><td>Ocene posle kupoprodaje</td><td>dok postoji nalog ocenjenog, i kad se oglas obriše (čuva se naslov oglasa). Ako obrišeš nalog, zvezdice i oznake koje si dao drugima ostaju u njihovom proseku, bez tvog imena i slike („Obrisan nalog"), a tvoj komentar se briše. Svoj komentar možeš i sam da obrišeš; zvezdice i oznake tada ostaju. Zapis o tvojim potvrdama posla (za ograničenje broja potvrda) stariji od 2 dana briše se pri tvojoj sledećoj potvrdi, a sav sa nalogom.</td></tr>
+    <tr><td>Ocene organizatora događaja</td><td>ostaju i kad se događaj obriše (čuva se naziv događaja); brišu se kad svoj nalog obriše onaj ko je dao ocenu ili organizator</td></tr>
+    <tr><td>Sačuvane objave</td><td>dok ih ne ukloniš iz „Sačuvano" ili dok se objava ili nalog ne obrišu</td></tr>
+    <tr><td>Komentari, lajkovi i reakcije na objavama, praćenje, zahtevi za praćenje, blokade, interesovanja</td><td>dok ih ne ukloniš ili ne obrišeš nalog; komentar i lajk na objavi nestaju i kad se objava obriše</td></tr>
+    <tr><td>Glasovi na Kontroli i prijave dolaska na događaj</td><td>glasovi nestaju sa Kontrolom, prijave dolaska sa događajem, ili kad obrišeš nalog</td></tr>
+    <tr><td>Niz dana zaredom</td><td>dok postoji nalog</td></tr>
+    <tr><td>Približna pozicija uz profil</td><td>prepisuje se pri svakom otvaranju Početne; briše se kad ukineš dozvolu za lokaciju (verzija 1.3.0 i novije) ili obrišeš nalog</td></tr>
+    <tr><td>Lista obaveštenja (zvonce)</td><td><strong>30 dana</strong>, pa se briše automatski; briše se i sa nalogom</td></tr>
+    <tr><td>Prijave sadržaja</td><td>Prijava i zapis prijavljenog sadržaja čuvaju se dok traje obrada, a posle zatvaranja prijave još 12 meseci, kao evidencija o postupanju, i kad je nalog u međuvremenu obrisan; zatim se brišu automatski. Prijave zbog sumnje na zloupotrebu dece, a kad ih prihvatimo i prijave zbog maloletnika i intimnih snimaka bez pristanka, ne brišu se automatski; rok određuje postupak sa nadležnim organima (niže u ovom odeljku). Ako je prijavljeni sadržaj već bio obrisan, ili ako postoji označena sumnja na zloupotrebu dece, u istim rokovima mogu da se čuvaju i ostali fajlovi iz naloga.</td></tr>
+    <tr><td>Rezultati automatske provere sadržaja</td><td>Ocene koje vrati automatska provera čuvamo 30 dana od provere, pa ih brišemo. Ako je sadržaj pod otvorenom prijavom, čuvamo ih dok je prijava otvorena i još 30 dana posle njenog zatvaranja. Ostaje samo oznaka da li je sadržaj prikazan ili sakriven, dok postoji sam sadržaj.</td></tr>
+    <tr><td>Fotografija profila koju smo uklonili</td><td>zapis o uklonjenoj fotografiji briše se automatski 30 dana od uklanjanja; sam fajl, koji drugi korisnici u aplikaciji ne vide, ostaje u skladištu do brisanja naloga. Ako se na nju odnosi otvorena prijava, zapis i fajl čuvaju se do zatvaranja prijave, a zatim još 12 meseci, kao dokaz prijave.</td></tr>
+    <tr><td>Pozivi u grupu</td><td>prihvaćen poziv se briše odmah; ostali (i odbijen) 30 dana od slanja, pa se brišu automatski; brišu se i kad se obriše grupa ili nalog onoga ko poziva ili onoga ko je pozvan</td></tr>
+    <tr><td>Token za obaveštenja</td><td>briše se pri odjavi; dnevnik poslatih obaveštenja (sa tokenom, bez teksta) briše se posle 48 sati, a zapis o obaveštenju o poruci na Androidu (bez teksta) posle jednog dana</td></tr>
+    <tr><td>Izveštaji o padovima (Sentry)</td><td>30 dana</td></tr>
+    <tr><td>Mejlovi u vezi sa nalogom (Resend)</td><td>podaci o poslatom mejlu i dnevnik slanja kod Resend-a 30 dana</td></tr>
+    <tr><td>Tehnički dnevnici zahteva sa IP adresom (Supabase)</td><td>7 dana</td></tr>
+    <tr><td>Dnevnici servera mape (Stadia Maps)</td><td>oko 7 do 14 dana, po politici privatnosti Stadia Maps</td></tr>
+    <tr><td>Rezervne kopije baze (Supabase)</td><td>dnevne kopije, 7 dana</td></tr>
   </table>
   </div>
   <p class="napomena">
     Fajlovi naloga pod otvorenom prijavom i isključenih naloga mogu da ostanu u skladištu i posle
-    navedenih rokova, dok se slučaj ne reši. Slika profila koju je uklonila automatska provera može
-    da ostane dok se profil ne promeni ili nalog ne obriše.
+    navedenih rokova, dok se slučaj ne reši. Slika profila koju je uklonila automatska provera ili administrator
+    čuva se izdvojeno i kad promeniš sliku profila, u roku iz reda „Fotografija profila koju smo uklonili“: zapis 30 dana, a fajl
+    do brisanja naloga; pod otvorenom prijavom do zatvaranja prijave i još 12 meseci (posle brisanja naloga kao u napomeni
+    „Izuzetak“ niže).
+  </p>
+  <p class="napomena">
+    Dok traje otvorena prijava na neki sadržaj, ili postoji sumnja na zloupotrebu dece, autor taj sadržaj ne može da
+    obriše, do kraja obrade prijave: objavu (i kad je prijavljen komentar na njoj), komentar, priču, oglas, događaj (i kad je prijavljen
+    komentar na njemu), poruku i razgovor ili grupu u kojoj je ta poruka, stavku galerije i komentar na njoj, ni fajlove
+    uz njih. Tekst prijavljene objave, oglasa ili događaja tada ne može da se izmeni, a slika profila pod prijavom ne
+    može da se promeni. Ovo ne sprečava brisanje naloga (napomena ispod).
+  </p>
+
+  <p class="napomena">
+    Ukratko: IP adresu čuvaju tehnički dnevnici (Supabase) 7 dana i server mape (Stadia Maps) oko 7 do 14 dana, a uz prijavu
+    na nalog dok sesija traje (za isteklu sesiju Supabase rok ne navodi); Sentry je ne čuva, a hCaptcha i GitHub (sajt) je
+    obrađuju po svojim pravilima. Posle brisanja naloga podaci se brišu odmah, iz rezervnih kopija za 7 dana; izuzeci su
+    sadržaj pod prijavom (do kraja obrade, a zapis prijave još 12 meseci posle zatvaranja), sumnja na zloupotrebu dece (dok
+    to traže nadležni organi) i evidencija saglasnosti (5 godina i nedelju dana).
   </p>
 
   <h3>Šta se dešava kad obrišeš nalog</h3>
@@ -274,7 +537,7 @@
     komentari, lajkovi, ocene, blokade i interesovanja — uključujući
     <strong>sve fotografije, video i glasovne poruke iz svih skladišta fajlova</strong>.
     Brisanje ne može da se poništi i posle njega ne držimo izvoz tvog naloga, a iz dnevnih rezervnih
-    kopija baze podaci nestaju kad te kopije isteknu.
+    kopija baze podaci nestaju kad te kopije isteknu (7 dana), a iz dnevnika pružalaca kad isteknu rokovi iz tabele iznad.
   </p>
   <p>
     Nalog brišeš u aplikaciji: <strong>Podešavanja → Obriši nalog</strong>, ili zahtevom
@@ -283,16 +546,19 @@
   <p class="napomena">
     Brišu se i poruke koje si poslao, pa nestaju i kod onih kojima si ih poslao. Razgovor jedan na
     jedan nestaje obema stranama, i kad nalog obriše tvoj sagovornik. U grupama nestaju poruke
-    obrisanog naloga, a ako je on napravio grupu, nestaje cela grupa sa porukama svih članova.
+    obrisanog naloga. Grupe čiji je on vlasnik ne nestaju: prelaze na člana koji je najduže u grupi. Briše se samo grupa
+    bez drugih aktivnih članova.
   </p>
   <p class="napomena">
-    Izuzetak, kad verzija 1.3.0 aplikacije postane obavezna, posle obaveštenja u aplikaciji: sadržaj na koji se odnosi
+    Izuzetak, kad verzija 1.3.0 aplikacije postane obavezna, posle obaveštenja u aplikaciji (do tada se sadržaj pod prijavom
+    briše zajedno sa nalogom, a ostaje zapis prijave iz reda „Prijave sadržaja“): sadržaj na koji se odnosi
     otvorena prijava, ili prijava protiv autora čiji je nalog isključen, sa pripadajućim fotografijama,
     videom ili glasovnom porukom i podacima profila ako je prijavljen profil,
-    čuvamo izdvojeno i nedostupno drugim korisnicima, <strong>samo do kraja obrade prijave</strong>.
-    Ako je prijava već zatvorena, a autor isključen, čuvamo ga najduže 90 dana od brisanja naloga.
+    čuvamo izdvojeno i nedostupno drugim korisnicima, <strong>samo do kraja obrade prijave</strong>; posle toga ostaje samo
+    zapis iz prijave, u roku iz reda „Prijave sadržaja“.
+    Ako je prijava već zatvorena, a autor isključen, čuvamo ga najduže 12 meseci od zatvaranja prijave.
     Kod sumnje na zloupotrebu dece koju je označila automatska provera ili administrator čuvamo ga dok se slučaj ne
-    prijavi nadležnima ili dok to nalažu nadležni organi, bez roka od 90 dana. Ako administrator posle provere zaključi da je oznaka, njegova ili automatska, bila pogrešna, izdvojenu kopiju brišemo najkasnije 7 dana od te odluke. Kod takve sumnje i kod isključenog naloga, kad se briše nalog autora, čuvamo
+    prijavi nadležnima ili dok to nalažu nadležni organi, bez roka od 12 meseci. Ako administrator posle provere zaključi da je oznaka, njegova ili automatska, bila pogrešna, izdvojenu kopiju brišemo najkasnije 7 dana od te odluke. Kod takve sumnje i kod isključenog naloga, kad se briše nalog autora, čuvamo
     u istom roku i njegovu e-mail adresu. Ako je prijavljeni sadržaj bio obrisan pre brisanja naloga, a prijava je
     još otvorena, u istom roku čuvamo i ostale fotografije i video iz tvog naloga,
     jer se tada više ne može utvrditi koji je fajl prijavljen. Kod označene sumnje na zloupotrebu dece, i kad prijavljeni sadržaj još postoji,
@@ -304,28 +570,44 @@
   <p class="napomena">
     Evidencija saglasnosti za automatsku proveru: čuvamo datum davanja, odbijanja i povlačenja saglasnosti, uz
     identifikator naloga, bez imena i drugih podataka, kao dokaz da je saglasnost postojala. Čuva se dok
-    nalog postoji, a posle brisanja naloga najduže 5 godina i nedelju dana od te odluke (čišćenje ide jednom nedeljno).
+    nalog postoji, a posle brisanja naloga najduže 5 godina i nedelju dana od brisanja naloga (čišćenje ide jednom nedeljno).
   </p>
   <p class="napomena">
     Nalog obrisan u aplikaciji briše se odmah. Zahtev poslat mejlom izvršavamo u roku od 7 dana, a
-    izuzetno kasnije kad to nalažu prijava nadležnima ili postupak pred njima, a dok verzija 1.3.0
-    aplikacije ne postane obavezna i kad je nalog povezan sa prijavom ili merom moderacije, dok se slučaj ne reši. Evidenciju o prijavi
+    izuzetno kasnije kad to nalažu prijava nadležnima ili postupak pred njima. Evidenciju o prijavi
     nadležnima, sa e-mail adresom naloga, čuvamo najmanje 5 godina.
   </p>
 
-  <h2>6. Tvoja prava</h2>
+  <h2 id="prava">6. Tvoja prava</h2>
   <p>Po Zakonu o zaštiti podataka o ličnosti imaš pravo na:</p>
   <ul>
-    <li><strong>pristup</strong> — da dobiješ kopiju svih podataka koje imamo o tebi</li>
-    <li><strong>ispravku</strong> — netačne podatke možeš sam izmeniti u aplikaciji, ili nam pisati</li>
-    <li><strong>brisanje</strong> — nalog i svi podaci, kako je opisano iznad</li>
-    <li><strong>prenosivost</strong> — podatke ti možemo poslati u čitljivom formatu (JSON)</li>
-    <li><strong>ograničenje obrade</strong> i <strong>prigovor</strong> na obradu zasnovanu na legitimnom interesu</li>
-    <li><strong>povlačenje saglasnosti</strong> — dozvole za lokaciju, kameru, mikrofon i obaveštenja ukidaš u podešavanjima telefona, bez objašnjenja</li>
+    <li><strong>pristup</strong> — da saznaš da li obrađujemo tvoje podatke i da dobiješ njihovu kopiju, uz informacije o svrsi, primaocima, rokovima i tvojim pravima (član 26. Zakona)</li>
+    <li><strong>ispravku i dopunu</strong> — netačne ili nepotpune podatke možeš sam izmeniti u aplikaciji, ili nam pisati</li>
+    <li><strong>brisanje</strong> — nalog i svi podaci, kako je opisano u odeljku 5</li>
+    <li><strong>ograničenje obrade</strong> — na primer dok proveravamo tačnost podataka ili tvoj prigovor</li>
+    <li><strong>prenosivost</strong> — podatke koje si nam dao šaljemo ti u čitljivom formatu (JSON), a gde je tehnički moguće i drugom rukovaocu. U verziji 1.3.0 i novijoj fajl sa podacima svog naloga (JSON) možeš i sam da preuzmeš: Podešavanja → „Preuzmi moje podatke“, jednom u 24 sata. U njemu je ono što si sam upisao ili poslao (nalog, profil, podešavanja, objave, komentari, priče, galerija, oglasi, događaji, ocene, praćenja, blokade, tvoje poruke i ostalo); tekst poruka koje su ti drugi poslali nije u njemu</li>
+    <li><strong>prigovor</strong> — vidi ispod</li>
+    <li><strong>povlačenje saglasnosti</strong> — dozvole za lokaciju, kameru, fotografije, mikrofon i obaveštenja ukidaš u podešavanjima telefona, a saglasnost za automatsku proveru (i posebnu saglasnost za video) u Podešavanjima aplikacije, bez objašnjenja. Povlačenje ne utiče na zakonitost obrade pre njega</li>
+    <li><strong>pritužbu Povereniku</strong> — vidi ispod</li>
   </ul>
   <p>
     Za svako od ovih prava dovoljan je jedan e-mail na
-    <a href="mailto:podrska@mojkomsiluk.com">podrska@mojkomsiluk.com</a>.
+    <a href="mailto:podrska@mojkomsiluk.com">podrska@mojkomsiluk.com</a>. Odgovaramo <strong>bez odlaganja, a najkasnije u
+    roku od 30 dana</strong> od prijema zahteva. Izuzetno, kad je to neophodno zbog složenosti ili broja zahteva, rok može da
+    se produži za još 60 dana; o tome i o razlozima obavestićemo te u prvih 30 dana. Ako po zahtevu ne postupimo, u istom roku
+    javljamo zašto i da možeš da podneseš pritužbu Povereniku ili tužbu sudu. Da bismo bili sigurni da zahtev šalješ ti, piši
+    sa e-mail adrese tvog naloga ili navedi korisničko ime.
+  </p>
+
+  <h3 id="prigovor">Pravo na prigovor</h3>
+  <p class="uvod">
+    <strong>U svakom trenutku možeš da uložiš prigovor</strong> na obradu koja se zasniva na našem legitimnom interesu
+    (odeljak 3): prikaz ocena posle kupoprodaje i ocena organizatora, moderacija i zaštita od zloupotrebe, provera da nisi robot (hCaptcha), izveštaji o greškama i padovima iz starijih verzija aplikacije (1.2.0 i ranije), i, podredno, obaveštenja komšijama u krugu (njih možeš i sam da isključiš po vrsti u Podešavanjima obaveštenja). Napiši na
+    <a href="mailto:podrska@mojkomsiluk.com">podrska@mojkomsiluk.com</a> na šta se prigovor odnosi i zašto, s obzirom na tvoju
+    posebnu situaciju. Tada prestajemo sa tom obradom tvojih podataka, osim ako pokažemo da postoje zakonski razlozi koji
+    pretežu nad tvojim interesima, pravima ili slobodama, ili ako je obrada potrebna za podnošenje, ostvarivanje ili odbranu
+    pravnog zahteva. Odgovaramo u roku od 30 dana. Tvoje podatke ne koristimo za direktno oglašavanje ni profilisanje u tu
+    svrhu.
   </p>
 
   <h3>Pravo na pritužbu</h3>
@@ -346,7 +628,8 @@
   <h2>7. Bezbednost</h2>
   <ul>
     <li>sva komunikacija ide preko šifrovane veze (HTTPS/TLS)</li>
-    <li>u bazi je uključena zaštita na nivou redova (Row Level Security) — korisnik tehnički ne može da pročita tuđe privatne podatke</li>
+    <li>u bazi je uključena zaštita na nivou redova (Row Level Security) — preko baze korisnik ne može da pročita tuđe privatne podatke, na primer tuđe poruke (izuzetak: približna pozicija iz odeljka 2)</li>
+    <li>fotografije, video i glasovne poruke čuvamo kao fajlove na javnim adresama: ko ima tačnu adresu fajla, može da ga otvori i bez prijave. Fajlovi iz poruka su na adresama koje je teško pogoditi (sadrže identifikator razgovora, a fotografije i nasumičan deo), a u aplikaciji ih vide samo učesnici razgovora ili članovi grupe. Verzija 1.3.0 i novija fajlove iz poruka otvara preko zaštićenih adresa koje važe sat vremena; dok se starije verzije aplikacije ne ažuriraju, isti fajlovi ostaju dostupni i na javnoj adresi, a javni pristup im ukidamo kad verzija 1.3.0 postane obavezna. Slika profila je dostupna svakome ko zna identifikator naloga</li>
     <li>prava pisanja su ograničena po koloni, pa korisnik ne može da promeni ono što ne sme</li>
     <li>lozinka se čuva isključivo kao kriptografski otisak</li>
     <li>postoje ograničenja broja objava, poruka, komentara i prijava, kao zaštita od zloupotrebe</li>
@@ -373,34 +656,124 @@
 
   <h2>9. Automatska obrada</h2>
   <p>
-    Tekst i fotografije objava, tekst oglasa, tekst komentara na objavama, kao i ime, opis i
-    fotografija profila automatski se proveravaju na nedozvoljen sadržaj. Proveravaju se i fotografije oglasa, uključujući naslovnu sliku.
+    Uz tvoju saglasnost automatski se proveravaju na nedozvoljen sadržaj: tekst i fotografije objava,
+    tekst i sve fotografije oglasa, komentari na objavama, slike u galeriji profila i komentari na njima,
+    fotografija, tekst i anketa u pričama, naziv, opis, mesto i fotografije događaja, komentari na događajima,
+    tekst ocena posle kupoprodaje, odgovora na njih i ocena organizatora događaja, slika grupe, kao i
+    ime, opis i fotografija profila. Sadržaj se u tu svrhu šalje usluzi OpenAI, u Sjedinjene Američke Države
+    (odeljak 4). Ovo je najviše što se šalje: proveru pojedinih vrsta sadržaja (na primer galerije profila, priča, događaja,
+    slike grupe i komentara na događajima) uključujemo postepeno, i tada jednom proverimo i ono što je već objavljeno, samo
+    kod korisnika koji su dali saglasnost. Dok provera neke vrste nije uključena, taj sadržaj se ne šalje usluzi OpenAI; komentar na događaju tada vidi samo njegov autor (i administrator).
+  </p>
+  <p>
+    <strong>Ko daje saglasnost.</strong> U verziji 1.3.0 i novijoj provera ide samo uz tvoju izričitu saglasnost. U
+    starijim verzijama aplikacije (1.2.0 i ranije), dok se ne ažuriraju, korisnicima koji o proveri nisu odlučili na
+    proveru idu tekst i fotografije objava, komentari na objavama i tekst i fotografije oglasa, na osnovu izvršenja ugovora
+    (član 12. stav 1. tačka 2. Zakona; tačka 4 Uslova 2.1.3, odeljak 3); ako si proveru izričito odbio, ne šaljemo ništa.
+  </p>
+  <p>
+    <strong>Bez saglasnosti</strong> i dalje objavljuješ i menjaš sadržaj, a tvoj sadržaj tada ne šaljemo usluzi OpenAI, nego ga
+    proveravaju filter reči i administrator (prijave). Ime, opis i fotografiju profila tada ne šaljemo usluzi OpenAI: opis i
+    fotografiju pregleda administrator, a ime i korisničko ime u verziji 1.3.0 i novijoj proverava filter reči u aplikaciji.
+    Osim čekanja na pregled videa (niže), odbijanje ili povlačenje saglasnosti ne ograničava ništa drugo u aplikaciji. Izuzetak u verziji 1.3.0: opis i fotografiju profila i sliku grupe bez saglasnosti ne možeš da promeniš (aplikacija tada traži saglasnost).
+  </p>
+  <p>
+    <strong>Filter reči.</strong> Kod svih korisnika, sa saglasnošću ili bez nje, naš server proverava određene reči u
+    javnom tekstu: u objavama i komentarima, naslovu i opisu oglasa, tekstu i anketi priče, komentarima u galeriji, nazivu i
+    opisu događaja, komentarima na događajima i tekstu ocena i odgovora na njih. Pretnja se odbija pri slanju, a sadržaj sa uvredom, pominjanjem maloletnih ili
+    nasiljem se sakriva i ide administratoru na pregled (dobijaš obaveštenje i možeš da tražiš ponovni pregled). Naziv grupe
+    sa spornom rečju se ne prihvata. Ovaj filter radi samo kod nas i ništa ne šalje drugima. Privatne poruke (jedan na jedan i u
+    grupama) se ne proveravaju; administrator vidi samo poruku koja mu je prijavljena.
+  </p>
+  <p>
+    <strong>Video.</strong> Aplikacija te posebno pita da li dozvoljavaš automatsku proveru videa. Ako dozvoliš, iz videa koji
+    posle toga dodaš u objavu ili galeriju šaljemo usluzi OpenAI do četiri slike iz videa (sličica i tri kadra); sam snimak i
+    zvuk se ne šalju i ne proveravaju se automatski. Objava sa više fotografija i videa i stavka galerije sa videom vidljive su
+    drugima tek kad provera svih njihovih fotografija i kadrova prođe; dok provera traje, ti vidiš oznaku „Proverava se".
+    Objava sa jednim videom vidljiva je odmah, a provera (i, kad je potreban, pregled administratora) stiže posle. Ako sve četiri slike prođu proveru, a tvoj nalog je stariji od 7 dana, nikad nije bio isključen i nije
+    pod posebnom zaštitom zbog sumnje na zloupotrebu dece, video se objavljuje bez pregleda administratora. U svim ostalim
+    slučajevima (neka slika iz videa je sporna, provera ne uspe, kadrova nema, na primer kod starijih verzija aplikacije, ili
+    nalog ne ispunjava te uslove) snimak pregleda administrator.
+    Ako ne dozvoliš proveru videa, video i dalje možeš da objaviš, ali tvoju objavu sa videom drugi vide tek kad je pregleda
+    administrator, i tek tada komšije dobijaju obaveštenje o njoj; ništa iz takvog videa ne šaljemo usluzi OpenAI. Dok
+    administrator ne pregleda takav video, objavu vidiš samo ti, sa oznakom „Čeka pregled“. Ako rok objave istekne pre
+    pregleda, sa objavom se postupa kao sa svakom isteklom objavom (odeljak 5). Saglasnost za video povlačiš u Podešavanjima
+    aplikacije, posebno ili zajedno sa saglasnošću za automatsku proveru.
+  </p>
+  <p>
     Ako provera sadržaj označi, on se <strong>sakriva i ide čoveku na pregled</strong> —
-    odluku o trajnom uklanjanju ne donosi mašina sama.
+    odluku o trajnom uklanjanju ne donosi mašina sama. Grupi se uklanja samo slika. Greška u proveri se nikad ne računa kao odobrenje: kad se kvar otkrije, obično u roku od nekoliko
+    minuta, nov sadržaj se sklanja od drugih dok provera ne uspe. Profil i grupa se zbog kvara ne sakrivaju.
   </p>
   <p>
     <strong>Profil se ne sakriva:</strong> sporno ime ili opis idu čoveku na pregled i ne menjaju
     se automatski, a fotografija profila se automatski uklanja samo kod najtežih nalaza.
   </p>
   <p>
-    Slike u galeriji profila i komentari na njima još ne prolaze
-    automatsku proveru (<a href="#najavljena-izmena">vidi odeljak 10</a>). Priče, događaji i
-    poruke se ne proveravaju automatski, a video se ne proverava ni u objavama.
+    Usluzi OpenAI se ne šalju poruke u razgovorima i grupama, naziv grupe, ni priče koje si sačuvao samo
+    u Uspomene, bez objave (privatne su, kao poruke; Uspomene se ne proveravaju). Zvuk videa se ne proverava automatski.
+    <strong>Priče:</strong> fotografija, tekst i anketa u priči idu usluzi OpenAI na proveru samo kod korisnika koji su dali
+    izričitu saglasnost, i tek kad proveru priča uključimo, a to radimo tek kad verzija 1.3.0 postane obavezna. Video u priči se ne šalje usluzi OpenAI; kad proveru priča uključimo,
+    priču sa videom autora koji nije dao posebnu saglasnost za video vidi administrator pre drugih. Priče korisnika bez saglasnosti pokrivaju prijave i
+    blokade (i filter reči za tekst). Video za koji nisi dao posebnu saglasnost ne šalje se usluzi OpenAI; njega pregleda
+    administrator. Administrator može da pogleda i video čiji su kadrovi provereni.
   </p>
   <p>
-    Kad ti se objava ili komentar sakriju ili nalog isključi, dobijaš obaveštenje sa razlogom i
-    adresom na koju možeš da se žališ. Nema automatskog odlučivanja koje bi te
+    Kad ti se sadržaj sakrije ili nalog isključi, dobijaš obaveštenje sa razlogom i
+    adresom na koju možeš da se žališ. U verziji 1.3.0 i novijoj u obaveštenju o sakrivenom sadržaju je i dugme „Zatraži ponovni pregled“:
+    zahtev pregleda čovek, najkasnije za 2 radna dana. Obaveštenje se ne šalje za sakriven tekst ocena (posle kupoprodaje,
+    odgovora na njih i ocena organizatora događaja) ni za automatski uklonjenu fotografiju profila; i tada
+    možeš da se žališ na <a href="mailto:podrska@mojkomsiluk.com">podrska@mojkomsiluk.com</a> (rokovi: <a href="/terms.html">Uslovi korišćenja</a>, tačka 13). Nema automatskog odlučivanja koje bi te
     pogađalo bez mogućnosti da se obratiš čoveku.
   </p>
 
   <h2>10. Izmene ove politike</h2>
   <p>
-    O svakoj značajnoj izmeni obavestićemo te u aplikaciji, pre nego što izmena stupi na snagu.
-    Datum poslednje izmene je na vrhu strane.
+    O svakoj značajnoj izmeni obavestićemo te u aplikaciji (u verziji 1.3.0 i novijoj). Datum od kog verzija važi je na vrhu strane, a prethodne
+    verzije su dostupne iz istorije izmena.
   </p>
 
   <h3 id="istorija-izmena">Istorija izmena</h3>
   <ul>
+    <li>
+      <strong>Verzija 2.4.0, važi od [DATUM OBJAVE]:</strong> rukovalac je naveden imenom, a aplikacija je za sada dostupna samo u Srbiji (odeljak 1). Automatska provera
+      obuhvata i galeriju profila, priče, događaje i sliku grupe; u verziji 1.3.0 i novijoj samo uz izričitu saglasnost, a
+      u starijim verzijama, dok se ne ažuriraju, kao izvršenje ugovora i samo za objave, komentare na objavama i
+      oglase; bez saglasnosti sadržaj i dalje može da se objavi, a proveravaju ga filter reči na našem serveru i administrator (odeljci 3, 4 i 9). Kad provera ne radi, nov
+      sadržaj čeka (odeljak 9). Novi odeljak o prenosu u druge države: Irska, Nemačka i Ujedinjeno Kraljevstvo; u SAD
+      Supabase (podrška i mreža za isporuku fajlova), Google, Expo, Apple, Resend i hCaptcha jer je prenos neophodan za
+      izvršenje ugovora (član 69. stav 1. tačka 2. Zakona; sertifikat Data Privacy Framework samo kao dodatna zaštita),
+      Sentry i OpenAI uz izričit pristanak, uz rizike prenosa (odeljak 4). Dodati su Resend (mejlovi), evropski serveri Stadia Maps od verzije
+      1.3.0, IP adresa u dnevnicima i uz sesiju, podaci o prijavi na nalog, tačniji opis izveštaja o padovima i rok od 30
+      dana za njih (odeljci 2, 4 i 5). Prava su dopunjena rokom za odgovor, a prigovor je izdvojen (odeljak 6). Dodat je
+      pododeljak „Podaci o tebi koje objave drugi" (odeljak 2) i tačan opis javnih adresa fajlova (odeljak 7).
+      Sadržaj pod prijavom čuva se i posle brisanja naloga, kad verzija 1.3.0 postane obavezna (odeljak 5); priča pod prijavom ostaje do kraja obrade; priča
+      može da se sačuva samo u Uspomene (odeljak 5). Dodate su oznake u pričama, prikaz ocena na profilu, nove vrste
+      obaveštenja (odeljci 2 i 4) i „Sačuvaj na telefon" (odeljak 4). Objava i stavka galerije mogu da imaju do 10
+      fotografija i videa; video u galeriji; provera do četiri slike iz videa (sličica i tri kadra) uz posebnu saglasnost;
+      objava sa više stavki vidljiva tek posle provere; lista „Sviđa se"; nacrt samo na telefonu; „Sačuvano"; lista
+      obaveštenja (zvonce); komentari na događajima; ocene posle kupoprodaje i ocene organizatora događaja; obaveštenje o
+      promeni ili otkazivanju događaja (odeljci 2, 3, 4, 5, 6 i 9). Objave prodaje, druženja i obaveštenja i oglasi
+      pokazuju približnu lokaciju; uz profil se čuva samo približna pozicija, a udaljenost do drugih računa se od kvadrata od
+      oko 1&nbsp;km (odeljak 2). OpenStreetMap Nominatim dobija koordinate zaokružene na polje od oko 110&nbsp;×&nbsp;80&nbsp;m
+      (starije verzije aplikacije: tačne); opis i fotografiju profila bez saglasnosti pregleda administrator; dodata je
+      predaja tačke aplikaciji za navigaciju, u verziji 1.3.0 bez teksta objave (odeljci 2, 4 i 9). Sadržaj pod prijavom ne
+      može da se obriše ni izmeni do kraja obrade, a kopija nestalog sadržaja u porukama se uklanja (odeljak 5). Dodat je
+      odeljak „Podaci na uređaju"; od verzije 1.3.0 se pri odjavi brišu i slike u privremenoj memoriji; pri ukidanju dozvole
+      za lokaciju sačuvana pozicija se briše; za karticu „Komšija sličnih interesovanja" ne obrađujemo posebne vrste
+      podataka (odeljak 2). Obaveštenje se ne šalje za sakriven tekst ocena ni za uklonjenu fotografiju profila (odeljak 9).
+      Dodati su: provera hCaptcha pri prijavi, registraciji i zahtevu za novu lozinku (legitimni interes, uz pravo na prigovor); izveštaji o padovima samo ako ih
+      uključiš (verzija 1.3.0 i novija, uz pristanak); filter reči na serveru i pravilo kada video ide bez pregleda
+      administratora (oznaka „Čeka pregled“); pretraga i „Prikaži me u pretrazi ljudi“; prekidač „Prikaži tekst poruke“,
+      nedeljni sažetak i obaveštenja o izgubljenim i nađenim ljubimcima (oko 2&nbsp;km); ankete u objavama; rang lista i
+      podešavanja vidljivosti; kartica sličnih interesovanja samo uz uključivanje, bez interesovanja o deci; preuzimanje
+      sopstvenih podataka (JSON); dugme „Zatraži ponovni pregled“; poziv u grupu umesto dodavanja i prelazak grupe na
+      najstarijeg člana pri brisanju naloga vlasnika; zaštićene adrese za fajlove iz poruka u verziji 1.3.0; smeštaj sajta i
+      prijem mejlova podrške (odeljci 2, 3, 4, 5, 6, 7 i 9). Rokovi: zapis prijave 12 meseci od zatvaranja, rezultati
+      automatske provere 30 dana (pod otvorenom prijavom do zatvaranja i još 30 dana), zapis o uklonjenoj fotografiji profila 30 dana, a sam fajl do brisanja naloga; niz dana zaredom raste samo od bodova (odeljci 2 i 5); proveru priča uključujemo kad verzija 1.3.0 postane obavezna (odeljak 9). Prenos u SAD je usklađen sa članom 69.
+      Zakona (odeljak 4).
+      <a href="/privacy-2.3.6.html">Prethodna verzija 2.3.6</a>.
+    </li>
     <li>
       <strong>Verzija 2.3.6, novembar 2026.:</strong> ako administrator zaključi da je oznaka sumnje na zloupotrebu dece bila pogrešna, izdvojenu kopiju brišemo najkasnije 7 dana od te odluke. Dopunjeno da objava sa lokacijom drugim korisnicima pokazuje tačnu tačku i da se na proveru šalju sve fotografije oglasa, uključujući naslovnu. Ispravljen je rok čuvanja događaja (odeljak 5).
     </li>
@@ -418,63 +791,14 @@
       je izuzetak za zahtev poslat mejlom (odeljak 5), rok za uklanjanje priloga je „po pravilu u roku od dve
       nedelje", dodata je napomena o fajlovima pod prijavom i o evidenciji prijava nadležnima (odeljak 5), navedeni su rok od 7 dana za brisanje naloga i rezervne kopije baze, ispravljeni su rok za kontrolu i opis provere oglasa i obaveštenja, dodati su Apple, OpenStreetMap Nominatim i unpkg, a najavljena izmena pomerena je na obaveznu verziju 1.3.0.
     </li>
-    <li>
-      <strong>Stupa na snagu kad verzija 1.3.0 aplikacije postane obavezna, posle obaveštenja u aplikaciji:</strong> posle
-      brisanja naloga čuva se izdvojeno sadržaj pod prijavom, u rokovima iz odeljka 5.
-    </li>
   </ul>
 
-  <h3 id="najavljena-izmena">Najavljena izmena — kad verzija 1.3.0 aplikacije postane obavezna</h3>
-  <p>
-    Izmena stupa na snagu kad verzija 1.3.0 aplikacije postane obavezna za sve korisnike, posle
-    obaveštenja u aplikaciji, a ne pre toga. U ranijoj najavi je pisalo „najranije 12. novembra 2026.";
-    to je sada pomereno na ovu verziju. Tada:
-  </p>
-  <ul>
-    <li>
-      <strong>Sadržaj pod prijavom</strong> čuva se i posle brisanja naloga, kako je opisano u odeljku 5.
-    </li>
-    <li>
-      <strong>Slike u galeriji profila i komentari na njima</strong> automatski se proveravaju na
-      nedozvoljen sadržaj, isto kao objave. Sadržaj se u tu svrhu šalje usluzi OpenAI, u Sjedinjene
-      Američke Države.
-    </li>
-    <li>
-      <strong>Na automatsku proveru ide samo sadržaj korisnika koji su za to dali izričitu saglasnost
-      u aplikaciji</strong>: objave, oglasi, komentari, profil i galerija. Bez saglasnosti ne mogu da se
-      objave objave, oglasi, slike, komentari, opis i slika profila. Ime i korisničko ime bez saglasnosti
-      proverava samo filter reči u aplikaciji, bez automatske provere. Slika grupe takođe traži saglasnost,
-      ali se ne šalje usluzi OpenAI i ne ide na automatsku proveru.
-    </li>
-    <li>
-      Provera jednom obuhvata i <strong>slike i komentare koji su već u galeriji</strong>, a ne samo nove,
-      kod korisnika koji su dali saglasnost. Slike ostalih korisnika se ne šalju na proveru i ne sakrivaju se.
-    </li>
-    <li>
-      Označen sadržaj se <strong>sakriva i ide čoveku na pregled</strong>. Ti ga i dalje vidiš, uz
-      obaveštenje o razlogu.
-    </li>
-    <li>
-      <strong>Dok je prijava otvorena</strong>, slika ili komentar na koje se prijava odnosi ne mogu da se
-      obrišu. Isto važi za sliku dok je otvorena prijava na komentar na njoj. Rok: dok se prijava
-      ne obradi. Brisanje naloga je opisano u odeljku 5.
-    </li>
-    <li>
-      Komentari na slikama u galeriji čuvaju se dok ih ne obrišeš ti ili vlasnik slike, ili dok se
-      slika ne obriše. Slika može da bude uklonjena i zbog kršenja Uslova korišćenja.
-    </li>
-    <li>
-      Blokada obuhvata i galeriju: blokirana osoba ne vidi tvoje slike, srca i komentare, niti ti
-      njene, i ne može da ih lajkuje ni komentariše. Izuzetak: komentare na svojoj slici i dalje
-      vidiš i možeš da ih obrišeš.
-    </li>
-  </ul>
-  <p>Ako se s tim ne slažeš, nalog možeš da obrišeš pre nego što izmena stupi na snagu (odeljak 5).</p>
+  <p>Ako se s izmenom ne slažeš, nalog možeš da obrišeš u svakom trenutku (odeljak 5).</p>
 
   <div class="contact-box">
     <h3>Kontakt</h3>
     <p>
-      Za sva pitanja o privatnosti, zahteve za pristup, ispravku, brisanje ili prenos podataka:<br>
+      Vasilije Anastasijević, Beograd, Srbija. Za sva pitanja o privatnosti, zahteve za pristup, ispravku, brisanje ili prenos podataka i prigovor:<br>
       <strong><a href="mailto:podrska@mojkomsiluk.com">podrska@mojkomsiluk.com</a></strong>
     </p>
   </div>
