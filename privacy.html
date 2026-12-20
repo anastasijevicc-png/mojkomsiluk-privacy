@@ -215,8 +215,8 @@
       obaveštenja i izveštaja o padu, i privremene fajlove dok snimaš ili biraš fotografiju i video.</li>
     <li><strong>Izveštaji o padu (Sentry)</strong> — kad nastane greška ili pad, aplikacija napravi izveštaj opisan gore
       („Podaci o padu aplikacije") i, ako trenutno nema veze, kratko ga čuva na telefonu dok ga ne pošalje. U verziji 1.3.0 i
-      novijoj to radi samo ako si uključio „Izveštaji o padovima“ (pravni osnov je tvoja saglasnost, odeljak 3); starije verzije
-      to rade bez pitanja (legitimni interes: da pronađemo i popravimo greške). Od verzije 1.3.0 se ne šalju podaci o sesijama
+      novijoj to radi samo ako si uključio „Izveštaji o padovima“ (pravni osnov je tvoja saglasnost, odeljak 3); verzija 1.2.0
+      to radi bez pitanja (legitimni interes: da pronađemo i popravimo greške), a najstarija verzija izveštaje ne šalje. Od verzije 1.3.0 se ne šalju podaci o sesijama
       (kad je aplikacija pokrenuta).</li>
   </ul>
   <p>Ovi podaci ne služe za oglase ni za praćenje, a aplikacija ne koristi alate za oglašavanje ni analitiku.</p>
@@ -282,8 +282,8 @@
     <tr>
       <td>izveštaji o greškama i padovima (Sentry)</td>
       <td><strong>U verziji 1.3.0 i novijoj: tvoja saglasnost</strong> (član 12. stav 1. tačka 1. Zakona), koju daješ uključivanjem
-          „Izveštaji o padovima“ u Podešavanjima (podrazumevano je isključeno) i povlačiš isključivanjem. <strong>U starijim
-          verzijama (1.2.0 i ranije): legitimni interes</strong> — da pronađemo i popravimo greške; možeš da uložiš prigovor (odeljak 6)</td>
+          „Izveštaji o padovima“ u Podešavanjima (podrazumevano je isključeno) i povlačiš isključivanjem. <strong>U verziji
+          1.2.0: legitimni interes</strong> — da pronađemo i popravimo greške; možeš da uložiš prigovor (odeljak 6)</td>
     </tr>
     <tr>
       <td>mejlovi koje nam pošalješ na podrska@mojkomsiluk.com i naši odgovori (odeljak 2, „Mejlovi koje nam pošalješ")</td>
@@ -352,8 +352,13 @@
     </tr>
     <tr>
       <td><strong>Stadia Maps</strong><br>podloga za mapu</td>
-      <td>koordinate dela mape koji gledaš i IP adresa tvog uređaja, pri učitavanju mape. Verzija 1.3.0 i novija mapu učitava sa evropskih servera Stadia Maps (tiles-eu.stadiamaps.com); starije verzije sa opšte adrese (tiles.stadiamaps.com), koja može da odgovori i sa servera van EU, uključujući SAD. Po politici privatnosti Stadia Maps, dnevnici servera se čuvaju oko 7 do 14 dana</td>
-      <td>EU (verzija 1.3.0 i novija); EU ili SAD (starije verzije)</td>
+      <td>koordinate dela mape koji gledaš i IP adresa tvog uređaja, pri učitavanju mape. Verzija 1.3.0 i novija mapu učitava sa evropskih servera Stadia Maps (tiles-eu.stadiamaps.com); verzija 1.2.0 sa opšte adrese (tiles.stadiamaps.com), koja može da odgovori i sa servera van EU, uključujući SAD. Najstarija verzija aplikacije (pre 1.2.0) podlogu mape ne učitava sa Stadia Maps, nego sa CARTO-a (red ispod). Po politici privatnosti Stadia Maps, dnevnici servera se čuvaju oko 7 do 14 dana</td>
+      <td>EU (verzija 1.3.0 i novija); EU ili SAD (verzija 1.2.0)</td>
+    </tr>
+    <tr>
+      <td><strong>CARTO</strong> (CartoDB Inc.)<br>podloga za mapu, samo najstarija verzija</td>
+      <td>koordinate dela mape koji gledaš i IP adresa tvog uređaja, pri učitavanju mape i birača lokacije, samo u najstarijoj verziji aplikacije (pre 1.2.0), sa adrese basemaps.cartocdn.com. Po uslovima CARTO-a, IP adresa se pri prijemu skraćuje, a dnevnici se čuvaju 30 dana</td>
+      <td>Sjedinjene Američke Države (mreža servera u više država)</td>
     </tr>
     <tr>
       <td><strong>OpenAI</strong><br>automatska provera sadržaja</td>
@@ -416,8 +421,8 @@
       bezbedno da otvaramo naloge.</li>
     <li><strong>Sentry</strong> (Functional Software, Inc.): izveštaji o padovima čuvaju se u Evropskoj uniji, a podaci o našem
       nalogu kod Sentry-ja i podrška su u SAD. Izveštaje šaljemo samo ako to uključiš u Podešavanjima; uključivanjem pristaješ
-      i na ovaj prenos (član 69. stav 1. tačka 1. Zakona). Isključivanjem slanje prestaje. (Starije verzije aplikacije, 1.2.0 i
-      ranije, izveštaje o padovima šalju bez pitanja; i oni se čuvaju u Evropskoj uniji, a za pristup iz SAD (podaci o našem
+      i na ovaj prenos (član 69. stav 1. tačka 1. Zakona). Isključivanjem slanje prestaje. (Verzija 1.2.0 izveštaje o padovima
+      šalje bez pitanja, a najstarija verzija ih ne šalje; i oni se čuvaju u Evropskoj uniji, a za pristup iz SAD (podaci o našem
       nalogu kod Sentry-ja i podrška) prenos je neophodan za izvršenje ugovora sa tobom (član 69. stav 1. tačka 2. Zakona), do dana
       kad verzija 1.3.0 postane obavezna.)</li>
     <li><strong>GitHub</strong> (GitHub Pages, smeštaj ovog sajta): prenos je neophodan za izvršenje ugovora sa tobom (član 69.
@@ -453,9 +458,11 @@
     (odeljak 9).
   </p>
   <p>
-    <strong>unpkg i Stadia Maps (starije verzije).</strong> Starije verzije aplikacije (1.2.0 i ranije) skripte mape
-    učitavaju sa unpkg-a, koji odgovara sa servera u više država, a podlogu mape sa opšte adrese Stadia Maps, koja može da
-    odgovori i sa servera u SAD. Verzija 1.3.0 i novija unpkg ne zove, a mapu učitava sa evropskih servera Stadia Maps. unpkg-u ide samo IP adresa, a Stadia Maps-u IP adresa i deo mape koji gledaš, i to zato što je neophodno
+    <strong>unpkg, Stadia Maps i CARTO (starije verzije).</strong> Starije verzije aplikacije (1.2.0 i ranije) skripte mape
+    učitavaju sa unpkg-a, koji odgovara sa servera u više država. Verzija 1.2.0 podlogu mape učitava sa opšte adrese Stadia
+    Maps, koja može da odgovori i sa servera u SAD, a najstarija verzija (pre 1.2.0) sa CARTO-a (CartoDB Inc., SAD). Verzija
+    1.3.0 i novija unpkg ni CARTO ne zove, a mapu učitava sa evropskih servera Stadia Maps. unpkg-u ide samo IP adresa, a
+    Stadia Maps-u i CARTO-u IP adresa i deo mape koji gledaš, i to zato što je neophodno
     da ti prikažemo mapu koju si otvorio (član 69. stav 1. tačka 2. Zakona).
   </p>
   <p>
@@ -529,6 +536,7 @@
     <tr><td>Mejlovi koje nam pošalješ (podrška)</td><td>u našem sanduču (Zoho Mail) najduže 12 meseci od poslednje poruke u prepisci, pa ih brišemo, osim kad nadležni organi nalažu da se čuvaju duže</td></tr>
     <tr><td>Tehnički dnevnici zahteva sa IP adresom (Supabase)</td><td>7 dana</td></tr>
     <tr><td>Dnevnici servera mape (Stadia Maps)</td><td>oko 7 do 14 dana, po politici privatnosti Stadia Maps</td></tr>
+    <tr><td>Dnevnici servera mape (CARTO, samo najstarija verzija aplikacije)</td><td>30 dana, sa skraćenom IP adresom, po uslovima CARTO-a</td></tr>
     <tr><td>Rezervne kopije baze (Supabase)</td><td>dnevne kopije, 7 dana</td></tr>
   </table>
   </div>
@@ -548,7 +556,7 @@
   </p>
 
   <p class="napomena">
-    Ukratko: IP adresu čuvaju tehnički dnevnici (Supabase) 7 dana i server mape (Stadia Maps) oko 7 do 14 dana, a uz prijavu
+    Ukratko: IP adresu čuvaju tehnički dnevnici (Supabase) 7 dana i server mape (Stadia Maps) oko 7 do 14 dana (CARTO, za najstariju verziju, 30 dana, skraćenu), a uz prijavu
     na nalog dok sesija traje (za isteklu sesiju Supabase rok ne navodi); Sentry je ne čuva, a hCaptcha i GitHub (sajt) je
     obrađuju po svojim pravilima. Posle brisanja naloga podaci se brišu odmah, iz rezervnih kopija za 7 dana; izuzeci su
     sadržaj pod prijavom (do kraja obrade, kad verzija 1.3.0 postane obavezna; do tada ostaje samo zapis prijave), zapis prijave
@@ -629,7 +637,7 @@
   <h3 id="prigovor">Pravo na prigovor</h3>
   <p class="uvod">
     <strong>U svakom trenutku možeš da uložiš prigovor</strong> na obradu koja se zasniva na našem legitimnom interesu
-    (odeljak 3): prikaz ocena posle kupoprodaje i ocena organizatora, moderacija i zaštita od zloupotrebe, provera da nisi robot (hCaptcha), izveštaji o greškama i padovima iz starijih verzija aplikacije (1.2.0 i ranije), i, podredno, obaveštenja komšijama u krugu (njih možeš i sam da isključiš po vrsti u Podešavanjima obaveštenja). Napiši na
+    (odeljak 3): prikaz ocena posle kupoprodaje i ocena organizatora, moderacija i zaštita od zloupotrebe, provera da nisi robot (hCaptcha), izveštaji o greškama i padovima iz verzije 1.2.0, i, podredno, obaveštenja komšijama u krugu (njih možeš i sam da isključiš po vrsti u Podešavanjima obaveštenja). Napiši na
     <a href="mailto:podrska@mojkomsiluk.com">podrska@mojkomsiluk.com</a> na šta se prigovor odnosi i zašto, s obzirom na tvoju
     posebnu situaciju. Tada prestajemo sa tom obradom tvojih podataka, osim ako pokažemo da postoje zakonski razlozi koji
     pretežu nad tvojim interesima, pravima ili slobodama, ili ako je obrada potrebna za podnošenje, ostvarivanje ili odbranu
@@ -784,7 +792,8 @@
       pokazuju približnu lokaciju; uz profil se čuva samo približna pozicija, a udaljenost do drugih računa se od kvadrata od
       oko 1&nbsp;km (odeljak 2). OpenStreetMap Nominatim dobija koordinate zaokružene na polje od oko 110&nbsp;×&nbsp;80&nbsp;m,
       i za tačku izabranu na mapi u oglasu (starije verzije aplikacije: tačne, samo uz trenutnu lokaciju); verzija 1.3.0 ne zove
-      unpkg (skripte mape su u aplikaciji); opis i fotografiju profila bez saglasnosti pregleda administrator; dodata je
+      unpkg (skripte mape su u aplikaciji); dodat je CARTO (podloga mape u najstarijoj verziji, pre 1.2.0), osnov prenosa i rok
+      dnevnika za njega (odeljci 4 i 5); opis i fotografiju profila bez saglasnosti pregleda administrator; dodata je
       predaja tačke aplikaciji za navigaciju, u verziji 1.3.0 bez teksta objave (odeljci 2, 4 i 9). Sadržaj pod prijavom ne
       može da se obriše ni izmeni do kraja obrade, a kopija nestalog sadržaja u porukama se uklanja (odeljak 5). Dodat je
       odeljak „Podaci na uređaju"; od verzije 1.3.0 se pri odjavi brišu i slike u privremenoj memoriji; pri ukidanju dozvole
@@ -798,7 +807,7 @@
       sopstvenih podataka (JSON); dugme „Zatraži ponovni pregled“; poziv u grupu umesto dodavanja i prelazak grupe na
       najstarijeg člana pri brisanju naloga vlasnika; zaštićene adrese za fajlove iz poruka u verziji 1.3.0
       (odeljci 2, 3, 5, 6, 7 i 9); smeštaj sajta (GitHub) i osnov prenosa za njega i za
-      izveštaje o padovima iz starijih verzija (odeljak 4); mejlovi podrške: šta obrađujemo, pravni osnov, primalac (sanduče
+      izveštaje o padovima iz verzije 1.2.0 (odeljak 4); mejlovi podrške: šta obrađujemo, pravni osnov, primalac (sanduče
       kod Zoho Mail-a u EU, uz mogući pristup tehničke podrške iz Indije, i osnov prenosa za to), ugovor o obradi i rok čuvanja (odeljci 2, 3, 4 i 5); zapis tokena za obaveštenja koji pri odjavi nije obrisan
       briše se najkasnije za 90 dana, a token uz profil najkasnije pri sledećoj odjavi, prijavi drugog naloga na tom telefonu ili
       brisanju naloga (odeljak 5). Rokovi: zapis prijave 12 meseci od zatvaranja, rezultati
